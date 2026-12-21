@@ -38,9 +38,9 @@ button.text-link:hover { text-decoration: underline; text-underline-offset: 4px;
 
 /* Logo intro. Hidden unless index.html adds the class; always removes itself. */
 .intro { display: none; }
-.show-intro .intro { position: fixed; inset: 0; z-index: 90; display: grid; place-content: center; justify-items: center; gap: 1.25rem; background: var(--navy-950); color: var(--on-dark-soft); animation: intro-out 0.5s 2.4s ease both; }
+.show-intro .intro { position: fixed; inset: 0; z-index: 90; display: grid; place-content: center; justify-items: center; gap: 1.25rem; background: var(--navy-950); color: var(--on-dark-soft); animation: intro-out 0.3s 0.7s ease both; }
 .intro .logo { flex-direction: column; text-align: center; color: #fff; }
-.intro .logo img { width: 6rem; animation: intro-turn 1.5s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.intro .logo img { width: 6rem; animation: intro-turn 0.65s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 .intro .logo strong { font-size: 2.5rem; }
 .intro .logo small { font-size: 1.0625rem; color: var(--on-dark-soft); }
 @keyframes intro-turn { from { transform: rotateY(-360deg); opacity: 0; } }
