@@ -1,3 +1,4 @@
+import { site } from '../data/site.js'
 import { useSite } from '../lib/useSite.js'
 import Icon from './Icon.jsx'
 import { Button } from './ui.jsx'
@@ -33,7 +34,7 @@ export function ContactDetails() {
   const { company, socials, openPayment, whatsapp } = useSite()
   return (
     <div className="contact-details">
-      <h2>Direct Channels &amp; Office (RC: {company.rcNumber})</h2>
+      <h2>Direct Channels &amp; Office (RC: {site.rc})</h2>
       <ul>
         <li><Icon name="phone" /><div><strong>Phone hotline</strong><a href={company.phoneHref}>{company.phoneDisplay.split(' / ')[0]}</a>{company.secondaryPhoneDisplay && <a href={company.secondaryPhoneHref}>{company.secondaryPhoneDisplay}</a>}</div></li>
         <li><Icon name="mail" /><div><strong>Email desk</strong><a href={`mailto:${company.email}`}>{company.email}</a></div></li>

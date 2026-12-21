@@ -71,7 +71,7 @@ export default function Header({ path }) {
         <div className="container header-inner">
           <div className="header-brand">
             <Logo />
-            <p className="rc-badge"><abbr title="Company registration number">RC:</abbr> {site.headerRc}</p>
+            <p className="rc-badge"><abbr title="Company registration number">RC:</abbr> {site.rc}</p>
           </div>
           <div className="header-actions">
             <button ref={searchRef} type="button" className="icon-button" aria-expanded={search} aria-controls="site-search" onClick={() => { setSearch(!search); setOpen(false) }}>
