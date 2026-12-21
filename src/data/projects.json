@@ -1,0 +1,155 @@
+[
+  {
+    "slot": "proj-multi-inverter-bess-plant",
+    "category": "Commercial / High-Capacity BESS",
+    "title": "Multi-Inverter Commercial & Estate LiFePO4 Power Room",
+    "location": "Nigeria (Client Facility — Verified Installation)",
+    "spec": "4× Hybrid Inverters + 4× Lithium Banks",
+    "sections": [
+      {
+        "title": "Client Power Challenge",
+        "text": "The facility required continuous, high-surge clean power capable of supporting heavy simultaneous AC and building loads while eliminating noisy round-the-clock diesel generator runtime."
+      },
+      {
+        "title": "Engineered Solution",
+        "text": "Phalz Solar engineered a multi-unit hybrid plant integrating Powdrive MAXWELL, dual FelicitySolar, and jsdsolar® hybrid inverters paired with a Debull stacked lithium tower and three floor-standing jsdsolar® LiFePO4 cabinets."
+      },
+      {
+        "title": "Safety & Protection Engineering",
+        "text": "Equipped with dedicated DC/AC combiner enclosures, heavy-duty rotary changeover switches, PVC trunking, and wall-mounted automatic fire-extinguishing balls."
+      }
+    ],
+    "hardware": [
+      "Powdrive MAXWELL Hybrid Inverter",
+      "FelicitySolar Hybrid Inverters (×2)",
+      "jsdsolar® Hybrid Inverter",
+      "Debull Stacked Lithium Tower + 3× jsdsolar® LiFePO4 Banks",
+      "Automatic Fire-Suppression Balls & Industrial Switchgear"
+    ],
+    "photos": [
+      "/images/projects/multi-inverter-bess-plant.webp",
+      "/images/projects/commercial-power-room-engineer.webp",
+      "/images/projects/lithium-battery-array-closeup.webp"
+    ]
+  },
+  {
+    "slot": "proj-bifacial-solar-carport",
+    "category": "Architectural Solar Carport",
+    "title": "Custom Structural Steel Bifacial Solar Carport Canopy",
+    "location": "Residential / Corporate Compound, Nigeria",
+    "spec": "Bifacial N-Type Canopy Array",
+    "sections": [
+      {
+        "title": "Client Power Challenge",
+        "text": "Maximizing solar generation capacity without crowding existing roofs while creating a modern, shaded multi-vehicle parking bay over interlocked paving."
+      },
+      {
+        "title": "Engineered Solution",
+        "text": "Fabricated and anchored a heavy-gauge dark structural steel canopy engineered with precision pitch and fitted with translucent-grid Bifacial Monocrystalline PV modules harvesting both direct sunlight and reflected ground irradiance."
+      },
+      {
+        "title": "Safety & Protection Engineering",
+        "text": "Bolted steel base-plate footings, concealed weatherproof DC cable management along steel purlins, and wind-uplift structural bracing."
+      }
+    ],
+    "hardware": [
+      "Custom Fabricated Steel Solar Carport Structure",
+      "Tier-1 Bifacial Glass-Cell Monocrystalline PV Modules",
+      "Weatherproof MC4 & Concealed Steel-Channel DC Routing"
+    ],
+    "photos": [
+      "/images/projects/solar-carport-topside-array.webp",
+      "/images/projects/bifacial-carport-underside.webp"
+    ]
+  },
+  {
+    "slot": "proj-jsdsolar-hybrid-residence",
+    "category": "Residential / SME Hybrid",
+    "title": "Executive Hybrid Inverter & Wheeled LiFePO4 Installation",
+    "location": "Nigeria (3-Phase 415V Distribution Tie-In)",
+    "spec": "jsdsolar® Hybrid + LiFePO4 Bank",
+    "sections": [
+      {
+        "title": "Client Power Challenge",
+        "text": "Delivering silent, zero-transfer-delay backup power integrated cleanly alongside an existing 63A 415V building electrical distribution board."
+      },
+      {
+        "title": "Engineered Solution",
+        "text": "Installed a wall-mounted jsdsolar® Pure Sine Wave MPPT Hybrid Inverter paired with a matching wheeled jsdsolar® LiFePO4 lithium battery bank, complete with neat trunking and dedicated AC breaker protection."
+      },
+      {
+        "title": "Safety & Protection Engineering",
+        "text": "Clean conduit separation between DC battery cables, PV input lines, and 415V/230V AC distribution sub-circuits."
+      }
+    ],
+    "hardware": [
+      "jsdsolar® Wall-Mounted Hybrid Inverter",
+      "jsdsolar® Floor-Standing LiFePO4 Battery Cabinet",
+      "Dedicated AC/DC Protection Enclosure"
+    ],
+    "photos": [
+      "/images/projects/jsdsolar-hybrid-install.webp"
+    ]
+  },
+  {
+    "slot": "proj-hillside-rooftop-pv",
+    "category": "Rooftop PV Engineering",
+    "title": "Precision Pitched-Roof Monocrystalline Array Engineering",
+    "location": "Hillside Estate Residence, Nigeria",
+    "spec": "Anodized Rail Rooftop Array",
+    "sections": [
+      {
+        "title": "Client Power Challenge",
+        "text": "Mounting a large monocrystalline solar array onto a pitched corrugated metal roof exposed to elevated hillside wind gusts without compromising roof waterproofing."
+      },
+      {
+        "title": "Engineered Solution",
+        "text": "Installed full-length heavy-gauge anodized aluminum mounting rails aligned to structural roof purlins with EPDM weather-sealed fasteners and mid/end module clamps ensuring optimal airflow cooling beneath the panels."
+      },
+      {
+        "title": "Safety & Protection Engineering",
+        "text": "Elevated rail clearance prevents module overheating in peak afternoon sun and eliminates water pooling."
+      }
+    ],
+    "hardware": [
+      "Tier-1 Monocrystalline Solar Panels",
+      "Heavy-Gauge Anodized Aluminum Mounting Rails",
+      "Weather-Sealed Roof Fasteners & Module Clamps"
+    ],
+    "photos": [
+      "/images/projects/rooftop-panel-clamping.webp",
+      "/images/projects/rooftop-rail-engineering.webp"
+    ]
+  },
+  {
+    "slot": "proj-showroom-distribution-hub",
+    "category": "Distribution & Retail Hub",
+    "title": "Phalz Solar Showroom, Portable ESS & Appliance Fulfillment",
+    "location": "Phalz Solar Operations Hub, Nigeria",
+    "spec": "itel Energy & Solar Appliances",
+    "sections": [
+      {
+        "title": "Client Power Challenge",
+        "text": "Providing households, SMEs, and installers with immediate access to genuine, un-counterfeited plug-and-play solar generators and energy-saving DC appliances."
+      },
+      {
+        "title": "Engineered Solution",
+        "text": "Maintains stocked inventory of itel Energy Power Tank All-in-One ESS units, itel Power Go portable stations, EST 16\"/18\" solar rechargeable fans, solar floodlights, and smart DC accessories backed by uniformed Phalz Solar support staff."
+      },
+      {
+        "title": "Safety & Protection Engineering",
+        "text": "Every portable ESS and solar appliance is sourced from verified OEM channels and inspected before customer handover."
+      }
+    ],
+    "hardware": [
+      "itel Energy Power Tank All-in-One ESS",
+      "itel Energy POWER GO Portable Stations",
+      "EST 16\" & 18\" Rechargeable Solar Fans & Solar Floodlights"
+    ],
+    "photos": [
+      "/images/team/phalz-team-itel-ess.webp",
+      "/images/products/itel-power-tank-showcase.webp",
+      "/images/products/solar-appliances-warehouse.webp"
+    ]
+  }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "id": "pkg-6kva-5kwh",
+    "segment": "Residential & SME",
+    "capacity": "6kVA / 48V + 5kWh + 4× 650W",
+    "name": "(6kVA/48V) Inverter & Solar Promo Package",
+    "price": 3800000,
+    "fallback": "Promo Offer: ₦3,800,000",
+    "idealFor": "2–4 bedroom homes, flats, bungalows & executive offices needing reliable AC + refrigeration backup",
+    "specs": [
+      {
+        "label": "INVERTER ARCHITECTURE",
+        "value": "6kVA / 48V Pure Sine Wave Hybrid Inverter (5-Year Inverter Warranty)"
+      },
+      {
+        "label": "BATTERY STORAGE",
+        "value": "1× 5kWh 48V Lithium Battery Bank (5-Year Lithium Warranty)"
+      },
+      {
+        "label": "SOLAR PV ARRAY",
+        "value": "4× 650W High-Efficiency Monocrystalline Solar Panels (2.6kWp • 25-Year PV Warranty)"
+      }
+    ],
+    "supports": [
+      "40 LED Bulbs, 6 Fans & 5 Television Sets",
+      "1 Standard Fridge, 1 Freezer, Washing Machine & Electric Blender",
+      "1× 1HP Energy-Efficient Air Conditioner"
+    ],
+    "scope": [
+      "6kVA/48V Hybrid Inverter, 1× 5kWh Lithium Battery & 4× 650W Monocrystalline Solar Panels",
+      "Complete Electric Cables, DC/AC Protection Breakers, Surge Arrestors & Mounting Accessories",
+      "Professional Turnkey Installation, Commissioning & 1-Year Free After-Sales Service Support"
+    ],
+    "excludes": "Civil roof repairs or custom steel carport canopy fabrication if requested separately",
+    "accessories": "1 Lithium Battery of 5kWh, 4× (650W) Solar Panels, Electric Cables, Accessories & Installation",
+    "appliances": "40 Bulbs, 6 Fans, 5 Television Sets, 1 Standard Fridge, Freezer, Washing Machine, 1× 1HP AC & Electric Blender"
+  },
+  {
+    "id": "pkg-6_5kva-12kwh",
+    "segment": "Residential & SME",
+    "capacity": "6.5kVA / 48V + 12kWh + 6× 650W",
+    "name": "(6.5kVA/48V) Inverter & 12kWh Solar Flyer Special",
+    "price": 4900000,
+    "fallback": "Promo Offer: ₦4,900,000",
+    "idealFor": "Featured Flyer Promo! Extended overnight lithium autonomy for 3–5 bedroom residences & offices (Offer ends Sat, 9th Jan 2027)",
+    "specs": [
+      {
+        "label": "INVERTER ARCHITECTURE",
+        "value": "6kVA / 6.5kVA 48V Hybrid Inverter (5-Year Inverter Warranty)"
+      },
+      {
+        "label": "BATTERY STORAGE",
+        "value": "1× 12kWh 48V Lithium-Ion / LiFePO4 Battery Bank (5-Year Lithium Warranty)"
+      },
+      {
+        "label": "SOLAR PV ARRAY",
+        "value": "6× 650W High-Efficiency Monocrystalline Solar Panels (3.9kWp • 25-Year PV Warranty)"
+      }
+    ],
+    "supports": [
+      "40 LED Bulbs, 6 Fans & 5 Television Sets with deep overnight lithium reserve",
+      "1 Standard Fridge, 1 Freezer, Washing Machine & Electric Blender",
+      "1× 1HP Air Conditioner with extended 12kWh battery autonomy"
+    ],
+    "scope": [
+      "6.5kVA/48V Hybrid Inverter, 1× 12kWh Lithium Battery & 6× 650W High-Efficiency Solar Panels",
+      "Complete Electric Cables, DC/AC Protection Accessories & Roof Mounting Hardware",
+      "Turnkey Installation, Commissioning & 1-Year Free After-Sales Service Support"
+    ],
+    "excludes": "Civil roof repairs or municipal earthing pit excavation where absent on site",
+    "accessories": "1 Lithium Battery of 12kWh, 6× (650W) Solar Panels, Electric Cables, Accessories & Installation",
+    "appliances": "40 Bulbs, 6 Fans, 5 Television Sets, 1 Standard Fridge, Freezer, Washing Machine, 1× 1HP AC & Electric Blender"
+  },
+  {
+    "id": "pkg-8kva-12kwh",
+    "segment": "Residential & SME",
+    "capacity": "8kVA Hybrid + 12kWh + 8× 650W",
+    "name": "(8kVA) Hybrid Inverter & Solar Promo Package",
+    "price": 6200000,
+    "fallback": "Promo Offer: ₦6,200,000",
+    "idealFor": "Executive duplexes, clinics, pharmacies & SMEs running dual 1.5HP ACs, pumping machine & multiple freezers",
+    "specs": [
+      {
+        "label": "INVERTER ARCHITECTURE",
+        "value": "8kVA High-Surge MPPT Hybrid Inverter (5-Year Inverter Warranty)"
+      },
+      {
+        "label": "BATTERY STORAGE",
+        "value": "1× 12kWh Lithium Battery Bank (5-Year Lithium Warranty)"
+      },
+      {
+        "label": "SOLAR PV ARRAY",
+        "value": "8× 650W High-Efficiency Monocrystalline Solar Panels (5.2kWp • 25-Year PV Warranty)"
+      }
+    ],
+    "supports": [
+      "50 LED Bulbs, 10 Fans & 6 Television Sets",
+      "2 Fridges, 2 Freezers, Washing Machine, Microwave & Electric Blender",
+      "2× 1.5HP Air Conditioners & Water Pumping Machine"
+    ],
+    "scope": [
+      "8kVA Hybrid Inverter, 1× 12kWh Lithium Battery & 8× 650W Monocrystalline Solar Panels",
+      "Pure Copper Electric Cables, Protection Breakers, SPD & Mounting Accessories",
+      "Professional Installation, Load Separation, Commissioning & 1-Year Free Service Support"
+    ],
+    "excludes": "Custom steel carport canopy fabrication (available as optional upgrade)",
+    "accessories": "1 Lithium Battery of 12kWh, 8× (650W) Solar Panels, Electric Cables, Accessories & Installation",
+    "appliances": "50 Bulbs, 10 Fans, 6 Television Sets, 2 Fridges, 2 Freezers, Washing Machine, 2× 1.5HP AC & Pumping Machine, Microwave & Electric Blender"
+  },
+  {
+    "id": "pkg-10kva-15kwh",
+    "segment": "Residential & SME",
+    "capacity": "10kVA Hybrid + 15kWh + 10× 650W",
+    "name": "(10kVA) Hybrid Inverter & 15kWh Solar Promo Package",
+    "price": 7250000,
+    "fallback": "Promo Offer: ₦7,250,000",
+    "idealFor": "4–6 bedroom luxury duplexes, medical clinics, corporate offices & commercial suites",
+    "specs": [
+      {
+        "label": "INVERTER ARCHITECTURE",
+        "value": "10kVA Heavy-Duty Hybrid Inverter (5-Year Inverter Warranty)"
+      },
+      {
+        "label": "BATTERY STORAGE",
+        "value": "1× 15kWh High-Capacity Lithium Battery Bank (5-Year Lithium Warranty)"
+      },
+      {
+        "label": "SOLAR PV ARRAY",
+        "value": "10× 650W High-Efficiency Monocrystalline Solar Panels (6.5kWp • 25-Year PV Warranty)"
+      }
+    ],
+    "supports": [
+      "50 LED Bulbs, 10 Fans & 6 Television Sets",
+      "2 Fridges, 2 Freezers, Washing Machine, Microwave & Electric Blender",
+      "2× 1.5HP Air Conditioners & Submersible Pumping Machine with deeper 15kWh reserve"
+    ],
+    "scope": [
+      "10kVA Hybrid Inverter, 1× 15kWh Lithium Battery & 10× 650W Monocrystalline Solar Panels",
+      "Complete Electric Cables, Combiner Protection, Changeover & Roof Mounting Rails",
+      "Turnkey Engineering Installation, Commissioning & 1-Year Free After-Sales Service Support"
+    ],
+    "excludes": "Custom steel ground/carport canopy fabrication unless specified",
+    "accessories": "1 Lithium Battery of 15kWh, 10× (650W) Solar Panels, Electric Cables, Accessories & Installation",
+    "appliances": "50 Bulbs, 10 Fans, 6 Television Sets, 2 Fridges, 2 Freezers, Washing Machine, 2× 1.5HP AC & Pumping Machine, Microwave & Electric Blender"
+  },
+  {
+    "id": "pkg-15kva-16kwh",
+    "segment": "Architectural & Residential",
+    "capacity": "15kVA / 48V + 16kWh + 12× 650W",
+    "name": "(15kVA/48V) Inverter & Solar Estate Promo Package",
+    "price": 8200000,
+    "fallback": "Promo Offer: ₦8,200,000",
+    "idealFor": "Large villas, estates, guest houses, supermarkets & multi-AC residences",
+    "specs": [
+      {
+        "label": "INVERTER ARCHITECTURE",
+        "value": "15kVA / 48V High-Capacity Hybrid Inverter System (5-Year Inverter Warranty)"
+      },
+      {
+        "label": "BATTERY STORAGE",
+        "value": "1× 16kWh 48V Lithium Battery Bank (5-Year Lithium Warranty)"
+      },
+      {
+        "label": "SOLAR PV ARRAY",
+        "value": "12× 650W High-Efficiency Solar Panels (7.8kWp • Rooftop or Optional Carport Ready)"
+      }
+    ],
+    "supports": [
+      "60 LED Bulbs & 10 Fans across main residence and security quarters",
+      "3 Fridges & Freezers, Washing Machine, Microwave & Electric Blender",
+      "3× 1HP Air Conditioners & Borehole Pumping Machine"
+    ],
+    "scope": [
+      "15kVA/48V Inverter System, 16kWh Lithium Battery Storage & 12× 650W Solar Panels",
+      "Heavy-duty Electric Cables, DC/AC Switchgear, Surge Protection & Mounting Accessories",
+      "Turnkey Installation, Commissioning & 1-Year Free After-Sales Service Support"
+    ],
+    "excludes": "Structural steel bifacial carport canopy quoted separately if roof mount is not used",
+    "accessories": "1 Lithium Battery of 16kWh, 12× (650W) Solar Panels, Electric Cables, Accessories & Installation",
+    "appliances": "60 Bulbs, 10 Fans, 3 Fridges and Freezers, Washing Machine, 3× 1HP AC, Pumping Machine, Microwave & Electric Blender"
+  },
+  {
+    "id": "pkg-30kva-highvac",
+    "segment": "Commercial / C&I",
+    "capacity": "30kVA High VAC + 35kWh + 28× 650W",
+    "name": "(30kVA/48V) High VAC Full Commercial & EV Package",
+    "price": 28100000,
+    "fallback": "Promo Offer: ₦28,100,000",
+    "idealFor": "Mansions with EV charging, hotels, hospitals, corporate headquarters, banks & commercial plazas",
+    "specs": [
+      {
+        "label": "INVERTER ARCHITECTURE",
+        "value": "30kVA / 48V High VAC Commercial Hybrid Inverter Plant (5-Year Warranty)"
+      },
+      {
+        "label": "BATTERY STORAGE",
+        "value": "7× (5kWh) Stackable Lithium Batteries — 35kWh Total + Stackable Rack & Smart BMS"
+      },
+      {
+        "label": "SOLAR PV ARRAY",
+        "value": "28× 650W Tier-1 Solar Panels (18.2kWp) + Solar Combiner Box & Mounting Rack"
+      }
+    ],
+    "supports": [
+      "90 Lighting Points, 8 TVs, 2 Fridges, 2 Freezers, Microwave, Blender, Iron & Washing Machine",
+      "3 Units of 2.5HP Air Conditioners & Submersible Pumping Machine",
+      "Dedicated 6kW Electric Vehicle (EV) Charger Support"
+    ],
+    "scope": [
+      "30kVA High VAC Plant, 7× 5kWh (35kWh) Stackable Lithium Bank, Rack & Master BMS",
+      "28× 650W Panels, Solar Combiner Box, Copper Busbar, Circuit Breakers & Mounting Rack",
+      "Full Installation Logistics, Commissioning & 1-Year Free After-Sales Service Support"
+    ],
+    "excludes": "Civil power-room building construction if an indoor plant room does not yet exist",
+    "accessories": "7× (5kWh) Lithium Batteries (35kWh), 28× (650W) Panels, Stackable Battery Rack, Battery Management System (BMS), Electric Cables & Circuit Breaker, Solar Combiner Box, Solar Mounting Rack & Busbar, Installation Logistics & Accessories",
+    "appliances": "90 Lighting Points, 8 TVs, 2 Fridges, 2 Freezers, Electric Iron, 6kW EV Charger, Pumping Machine, 3 Units of 2.5HP Air Conditioner, Microwave, Electric Blender & Washing Machine"
+  },
+  {
+    "id": "pkg-50kva-highvac",
+    "segment": "Commercial / C&I",
+    "capacity": "50kVA High VAC + 75kWh + 64× 650W",
+    "name": "(50kVA/48V) High VAC Full Enterprise Plant Package",
+    "price": 42200000,
+    "fallback": "Promo Offer: ₦42,200,000",
+    "idealFor": "Large hotels, hospitals, supermarkets, boarding schools, estates & multi-story commercial complexes",
+    "specs": [
+      {
+        "label": "INVERTER ARCHITECTURE",
+        "value": "50kVA / 48V High VAC Multi-Inverter Commercial Plant (5-Year Warranty)"
+      },
+      {
+        "label": "BATTERY STORAGE",
+        "value": "5× (15kWh) Lithium Batteries — 75kWh Total + Stackable Rack & Industrial BMS"
+      },
+      {
+        "label": "SOLAR PV ARRAY",
+        "value": "64× 650W Tier-1 Solar Panels (41.6kWp) + Combiner Box, Busbar & Mounting Racks"
+      }
+    ],
+    "supports": [
+      "120 Lighting Points, 20 TVs, 4 Fridges, 4 Freezers & Commercial Laundry/Washing Machine",
+      "5 Units of 2.5HP Air Conditioners & Heavy-Duty Water Pumping Machine",
+      "Commercial EV Charger & Continuous Office/IT Infrastructure"
+    ],
+    "scope": [
+      "50kVA High VAC Inverter System, 5× 15kWh (75kWh) Lithium Storage, Stackable Rack & BMS",
+      "64× 650W Solar Modules (41.6kWp), Combiner Boxes, Busbar, Circuit Breakers & Mounting Racks",
+      "Nationwide Installation Logistics, Commissioning & 1-Year Free After-Sales Service Support"
+    ],
+    "excludes": "Dedicated plant-room civil construction or external transformer upgrade",
+    "accessories": "5× (15kWh) Lithium Batteries (75kWh), 64× (650W) Panels, Stackable Battery Rack, Battery Management System (BMS), Electric Cables & Circuit Breaker, Solar Combiner Box, Solar Mounting Rack & Busbar, Installation Logistics & Accessories",
+    "appliances": "120 Lighting Points, 20 TVs, 4 Fridges, 4 Freezers, Pumping Machine, EV Charger, 5 Units of 2.5HP Air Conditioner & Washing Machine"
+  },
+  {
+    "id": "pkg-125kva-pcs",
+    "segment": "Commercial / C&I",
+    "capacity": "125kVA PCS + 261kWh HV + 168× 650W",
+    "name": "(125kVA PCS) Full Industrial High-Voltage BESS Plant",
+    "price": 160100000,
+    "fallback": "Promo Offer: ₦160,100,000",
+    "idealFor": "Factories, cold-chain facilities, shopping malls, multi-floor elevators, industrial bakeries & EV charging hubs",
+    "specs": [
+      {
+        "label": "INVERTER ARCHITECTURE",
+        "value": "125kVA 3-Phase Industrial Power Conversion System (PCS — 5-Year Warranty)"
+      },
+      {
+        "label": "BATTERY STORAGE",
+        "value": "261kWh High-Voltage Outdoor Waterproof Lithium Battery Storage Cabinet (5-Year Warranty)"
+      },
+      {
+        "label": "SOLAR PV ARRAY",
+        "value": "168× 650W Tier-1 Solar Panels (109.2kWp Industrial Array • 25-Year PV Warranty)"
+      }
+    ],
+    "supports": [
+      "Industrial Chillers, 3-Phase Air Conditioners & Multi-Floor Passenger/Service Elevators",
+      "Air Compressors, Industrial Water Heaters, Industrial Ovens & Industrial Pumping Machines",
+      "Commercial Multi-Bay EV Charging Station"
+    ],
+    "scope": [
+      "125kVA Industrial PCS + 261kWh High-Voltage Outdoor Waterproof Lithium BESS",
+      "168× 650W Solar Array (109.2kWp), Industrial Switchgear, Cabling & Mounting Structure",
+      "Full EPC Installation Logistics, Testing, Commissioning & 1-Year Free After-Sales Support"
+    ],
+    "excludes": "Civil concrete pad casting or municipal high-tension grid permits where required",
+    "accessories": "261kWh High Voltage Outdoor Waterproof Battery Storage (Lithium), 168× (650W) Panels, Installation Logistics & Accessories",
+    "appliances": "Chillers, 3-Phase Air Conditioners, Elevator, Air Compressor, Industrial Water Heater, Industrial Oven, Industrial Pumping Machine & EV Charging Station"
+  },
+  {
+    "id": "pkg-portable-ess",
+    "segment": "Portable / Apartment",
+    "capacity": "320Wh – 1.5kVA Plug & Play",
+    "name": "Starter Portable & Mini-Office ESS (itel Energy Series)",
+    "price": 0,
+    "fallback": "Instant Quotation Ready",
+    "idealFor": "Students, studio apartments, POS/retail kiosks, remote workers & Starlink backup",
+    "specs": [
+      {
+        "label": "INVERTER ARCHITECTURE",
+        "value": "All-in-One Pure Sine Wave ESS (itel Energy Power Go / Power Tank Series)"
+      },
+      {
+        "label": "BATTERY STORAGE",
+        "value": "Integrated Grade-A LiFePO4 Lithium Pack"
+      },
+      {
+        "label": "SOLAR PV ARRAY",
+        "value": "Foldable or Balcony/Roof Monocrystalline PV Option"
+      }
+    ],
+    "supports": [
+      "Laptops, monitors, Wi-Fi router & Starlink terminal",
+      "LED lighting points & phone/tablet fast charging",
+      "DC/Energy-saving standing fans & TV decoder"
+    ],
+    "scope": [
+      "Genuine itel Energy All-in-One unit in sealed OEM box",
+      "Built-in BMS & overload protection",
+      "Setup walkthrough & solar charging cable guidance"
+    ],
+    "excludes": "Heavy heating appliances, pressing irons, ACs or borehole pumps"
+  }
+]

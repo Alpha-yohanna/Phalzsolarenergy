@@ -1,0 +1,148 @@
+[
+  {
+    "slug": "residential-hybrid",
+    "segment": "Home & Estate",
+    "title": "Residential Hybrid & Off-Grid Solar",
+    "summary": "Whisper-quiet 24/7 clean electricity for apartments, duplexes, and luxury residences—eliminating fuel queues, generator fumes, and sudden PHCN blackouts.",
+    "points": [
+      "Seamless <10ms automatic switchover for sensitive electronics & Wi-Fi",
+      "Engineered to run inverter ACs, freezers, pumping machines & home entertainment",
+      "Neat PVC conduit trunking, dedicated DB sub-panels & surge protection"
+    ],
+    "scope": [
+      "Site Load Audit",
+      "Custom Wiring Diagram",
+      "Turnkey Installation",
+      "User Handover"
+    ]
+  },
+  {
+    "slug": "commercial-industrial-epc",
+    "segment": "Enterprise & Industry",
+    "title": "Commercial & Industrial (C&I) 3-Phase EPC",
+    "summary": "High-availability 415V three-phase and parallel multi-inverter solar plants engineered for banks, hospitals, hotels, schools, supermarkets, cold rooms, and factories.",
+    "points": [
+      "Diesel-generator & grid hybrid synchronization to slash monthly AGO fuel OPEX",
+      "Multi-inverter parallel redundancy (Powdrive MAXWELL, FelicitySolar, jsdsolar®)",
+      "Industrial switchgear, rotary changeovers & automatic fire-suppression balls"
+    ],
+    "scope": [
+      "Energy Audit Profile",
+      "3-Phase Engineering",
+      "Regulatory Safety",
+      "SLA O&M"
+    ]
+  },
+  {
+    "slug": "bess-minigrids",
+    "segment": "Grid & Storage",
+    "title": "LiFePO4 Battery Storage (BESS) & Mini-Grids",
+    "summary": "Scalable Lithium Iron Phosphate (LiFePO4) battery banks and community/estate mini-grids built for 6,000+ deep cycles, rapid solar recharging, and thermal safety.",
+    "points": [
+      "Modular 5kWh to 100kWh+ floor-standing, wall & rack-mounted lithium towers",
+      "Smart BMS cell balancing, low-voltage cutoffs & high-amp DC breaker protection",
+      "Gated estate & rural cluster microgrid distribution architecture"
+    ],
+    "scope": [
+      "Storage Architecture",
+      "BMS Integration",
+      "Fire-Safe Plant Room Setup"
+    ]
+  },
+  {
+    "slug": "bifacial-solar-carports",
+    "segment": "Architectural Solar",
+    "title": "Bifacial Solar Carports & Steel Canopies",
+    "summary": "Transform open parking spaces into dual-purpose architectural structures that shield vehicles from harsh tropical heat while harvesting high-yield bifacial solar power.",
+    "points": [
+      "Custom structural steel fabrication with anti-corrosion treatment & civil footings",
+      "Bifacial N-Type glass-glass modules capturing both direct sun and reflected ground light",
+      "Ideal for corporate headquarters, hotels, worship centers, malls & luxury compounds"
+    ],
+    "scope": [
+      "Structural Fabrication",
+      "Civil Anchoring",
+      "Waterproof Canopy PV Integration"
+    ]
+  },
+  {
+    "slug": "solar-boreholes-irrigation",
+    "segment": "Water & AgTech",
+    "title": "Solar-Powered Water Boreholes & Irrigation",
+    "summary": "Guaranteed daily water supply without running a heavy generator just to pump water—serving residential estates, farms, schools, and community water projects.",
+    "points": [
+      "Dedicated solar pump inverters (VFD) & high-head AC/DC submersible pumps",
+      "Automated float-switch tank level control & dry-run motor protection",
+      "Drip & sprinkler agricultural solar irrigation systems for year-round farming"
+    ],
+    "scope": [
+      "Hydro-Power Sizing",
+      "Pump VFD Commissioning",
+      "Tank Float Automation"
+    ]
+  },
+  {
+    "slug": "solar-street-lighting",
+    "segment": "Public & Estate Infra",
+    "title": "Autonomous Solar Street & Perimeter Lighting",
+    "summary": "High-lumen All-in-One and split-type LED solar street lights and floodlights engineered for gated estates, industrial yards, campuses, and municipal roads.",
+    "points": [
+      "Automatic dusk-to-dawn optical sensors + radar motion-dimming battery preservation",
+      "Integrated LiFePO4 battery packs rated for multi-night rainy-season autonomy",
+      "Galvanized steel poles, concrete foundation bolts & anti-theft hardware"
+    ],
+    "scope": [
+      "Photometric Pole Spacing",
+      "Civil Mounting",
+      "Dusk-to-Dawn Calibration"
+    ]
+  },
+  {
+    "slug": "solar-cctv-security",
+    "segment": "Security Power",
+    "title": "24/7 Solar CCTV, Smart Surveillance & Access",
+    "summary": "Security cameras fail if power fails. We deploy independent solar-powered IP/4G PTZ cameras, NVR power banks, electric fence backup, and smart gate power.",
+    "points": [
+      "Standalone solar 4G/Wi-Fi PTZ cameras for remote sites, farms & construction perimeters",
+      "Dedicated DC/hybrid uninterrupted power banks for central NVRs, routers & Starlink",
+      "Zero blind-spot uptime even during extended grid or main-inverter maintenance"
+    ],
+    "scope": [
+      "Perimeter Survey",
+      "Camera & NVR Solar Backup",
+      "Mobile Viewing Setup"
+    ]
+  },
+  {
+    "slug": "portable-ess-appliances",
+    "segment": "Retail & Wholesale",
+    "title": "Portable Power Stations & Solar Appliances",
+    "summary": "Plug-and-play clean energy products for renters, students, SMEs, and mobile professionals—including itel Energy All-in-One ESS units and rechargeable solar fans.",
+    "points": [
+      "itel Energy Power Tank All-in-One ESS & Power Go portable lithium stations",
+      "EST 16\" & 18\" AC/DC solar rechargeable standing fans with solar charging panels",
+      "Wholesale & retail supply with genuine manufacturer warranty support"
+    ],
+    "scope": [
+      "Authentic OEM Supply",
+      "Compatibility Guidance",
+      "Bulk & Retail Fulfillment"
+    ]
+  },
+  {
+    "slug": "energy-audit-om-retrofits",
+    "segment": "Lifecycle Care",
+    "title": "Energy Audits, Lithium Retrofits & Preventive O&M",
+    "summary": "Already own an underperforming inverter setup? Our engineers audit, re-wire, upgrade dead tubular batteries to LiFePO4, and maintain commercial solar assets.",
+    "points": [
+      "Drop-in LiFePO4 battery upgrades & MPPT charge-profile recalibration",
+      "Unsafe wiring remediation: proper DC fuses, SPDs, earthing & fire-suppression balls",
+      "Scheduled PV array cleaning, torque checks, thermal inspection & fault diagnostics"
+    ],
+    "scope": [
+      "Diagnostic Report",
+      "Safety Re-Engineering",
+      "Scheduled O&M Contract"
+    ]
+  }
+]

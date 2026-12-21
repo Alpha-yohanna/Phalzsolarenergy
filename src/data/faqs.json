@@ -1,0 +1,62 @@
+[
+  {
+    "topic": "Warranty & Guarantee",
+    "question": "What warranty and after-sales support comes with Phalz Solar Energy Limited installations?",
+    "answer": "Every complete Phalz Solar package is backed by our written multi-tier guarantee: Five (5)-Year Warranty on Lithium Batteries, Twenty-Five (25)-Year Performance Warranty on Solar Panels, Five (5)-Year Warranty on Inverters, plus One (1) Year Free After-Sales Service Support.",
+    "verified": "2026-12-03"
+  },
+  {
+    "topic": "Pricing & Delivery",
+    "question": "What are the current Phalz Solar Special Promo Offer package prices (6kVA to 125kVA)?",
+    "answer": "Our Special Promo Offer turnkey packages (inclusive of lithium storage, 650W monocrystalline panels, electric cables, accessories & installation) start at: 6kVA/48V + 5kWh (₦3,800,000), 6.5kVA/48V + 12kWh Flyer Special (₦4,900,000), 8kVA Hybrid + 12kWh (₦6,200,000), 10kVA Hybrid + 15kWh (₦7,250,000), 15kVA/48V + 16kWh (₦8,200,000), 30kVA High VAC + 35kWh (₦28,100,000), 50kVA High VAC + 75kWh (₦42,200,000), and 125kVA PCS + 261kWh HV Industrial Plant (₦160,100,000). View the full breakdown on our Solar Packages page!",
+    "verified": "2026-12-03"
+  },
+  {
+    "topic": "Batteries & Storage",
+    "question": "Why does Phalz Solar recommend LiFePO4 lithium batteries over tubular lead-acid batteries?",
+    "answer": "Grade-A Lithium Iron Phosphate (LiFePO4) batteries deliver 6,000+ charge cycles, deeper usable capacity (up to 80%–90% Depth of Discharge), 3× faster solar recharging between cloudy intervals, zero acid fumes, built-in BMS protection, and a 5-Year Lithium Battery Warranty—making their multi-year cost per kWh far lower than replacing tubular batteries every 18–24 months.",
+    "verified": "2026-12-03"
+  },
+  {
+    "topic": "System Sizing",
+    "question": "Can a Phalz Solar hybrid system run air conditioners, freezers, EV chargers, and a water borehole pump?",
+    "answer": "Yes! Depending on your package tier—from our 6kVA/6.5kVA packages (running 1× 1HP AC, fridge, freezer & washing machine) and 8kVA/10kVA packages (running 2× 1.5HP ACs + pumping machine) up to our 30kVA/50kVA/125kVA High VAC & PCS plants (running multiple 2.5HP/3-phase ACs, EV chargers, chillers & elevators)—we size both continuous kWh storage and peak starting surge accurately.",
+    "verified": "2026-12-03"
+  },
+  {
+    "topic": "Carports & Panels",
+    "question": "What if my roof does not have enough space or faces the wrong angle?",
+    "answer": "We design and fabricate custom structural steel Bifacial Solar Carports and ground-mount canopies. Bifacial solar panels harvest direct sunlight from above and reflected light from paving below while keeping your vehicles cool and protected.",
+    "verified": "2026-11-27"
+  },
+  {
+    "topic": "Operations & Grid",
+    "question": "How does the system perform during heavy rainy season or harmattan haze?",
+    "answer": "Our hybrid inverters combine high-voltage MPPT trackers (which harvest diffuse daylight efficiently with 650W monocrystalline panels) with configurable grid/generator smart charging. During multi-day storms, your system automatically prioritizes solar first and seamlessly tops up LiFePO4 storage only when needed.",
+    "verified": "2026-12-03"
+  },
+  {
+    "topic": "Safety & Standards",
+    "question": "What safety protections do you install inside residential and commercial inverter rooms?",
+    "answer": "Every Phalz Solar installation follows strict DC and AC protection standards: dedicated DC MCCBs/fuses, AC/DC Surge Protection Devices (SPDs), combiner boxes, copper busbars, industrial rotary changeover switches, PVC conduit cable trunking, proper earthing verification, and wall-mounted automatic fire-extinguishing balls in high-capacity plant rooms.",
+    "verified": "2026-11-27"
+  },
+  {
+    "topic": "Upgrades & O&M",
+    "question": "I already have an inverter and panels, but my batteries die quickly. Can you upgrade just my storage?",
+    "answer": "Yes. Our engineers perform a diagnostic audit of your existing inverter voltage, charging parameters, PV array output, and cabling, then retrofit compatible 24V or 48V LiFePO4 lithium battery banks and recalibrate your charge controller.",
+    "verified": "2026-11-27"
+  },
+  {
+    "topic": "Upgrades & O&M",
+    "question": "Does Phalz Solar offer a Yearly Maintenance Package (Annual O&M Care) after my 1-year free support?",
+    "answer": "Yes! Every new turnkey installation includes 1 Year Free After-Sales Service Support, and clients can also subscribe to our Yearly Solar & LiFePO4 Maintainers Packages covering scheduled rooftop/carport panel washing, LiFePO4 BMS cell-health diagnostics, inverter MPPT calibration, thermal & breaker torque checks, and priority engineer fault response.",
+    "verified": "2026-12-03"
+  },
+  {
+    "topic": "Pricing & Delivery",
+    "question": "Where is Phalz Solar Energy Limited located and where do you install?",
+    "answer": "Our office is located at No. 8, 2nd Floor, Day & Night Plaza, Abuja-Keffi Road, Beside International Market, Mararaba (RC: 9840139), and we execute turnkey residential, commercial, and industrial EPC installations nationwide across all 36 states & FCT. Call or WhatsApp 0816 049 4886 or 0905 852 3883 anytime.",
+    "verified": "2026-12-03"
+  }
+]

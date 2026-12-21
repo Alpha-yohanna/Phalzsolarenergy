@@ -1,0 +1,208 @@
+{
+  "companyProfile": {
+    "rcNumber": "9840139",
+    "phoneDisplay": "0816 049 4886 / 0905 852 3883",
+    "phoneHref": "tel:+2348160494886",
+    "secondaryPhoneDisplay": "0905 852 3883",
+    "secondaryPhoneHref": "tel:+2349058523883",
+    "whatsappNumber": "2348160494886",
+    "email": "info@phalzsolarenergyltd.com",
+    "headquarters": "No. 8, 2nd Floor, Day & Night Plaza, Abuja-Keffi Road, Beside International Market, Mararaba (Nationwide EPC Delivery Across All 36 States & FCT)",
+    "businessHours": "Mon – Sat: 8:00 AM – 6:00 PM WAT (24/7 Priority SLA Support for C&I Clients)"
+  },
+  "deals": [
+    {
+      "id": "deal-flyer-6_5kva-12kwh",
+      "title": "Flyer Special: 6kVA/6.5kVA Hybrid + 12kWh Lithium + 6× 650W Solar Package",
+      "badge": "OFFER ENDS SAT, 9TH JAN 2027",
+      "description": "6kVA/6.5kVA Hybrid Inverter + 12kWh Lithium-Ion Battery + 6 Units of 650W High-Efficiency Monocrystalline Panels + Electric Cables, Accessories, Installation & Commissioning. Powers 1HP AC, Fridge, Freezer, Washing Machine, 5 TVs, 6 Fans & 40 Bulbs!",
+      "customPriceNgn": 4900000,
+      "originalPriceNgn": 5450000,
+      "templateId": "midnight-cyber-gold",
+      "image": "/images/projects/jsdsolar-hybrid-install.webp",
+      "ctaText": "Claim Flyer Promo & Quote",
+      "active": true
+    },
+    {
+      "id": "deal-promo-6kva-5kwh",
+      "title": "Special Promo: 6kVA/48V Inverter + 5kWh Lithium + 4× 650W Solar Package",
+      "badge": "SPECIAL PROMO OFFER",
+      "description": "Complete 6kVA/48V Inverter + 5kWh Lithium Battery + 4× 650W Monocrystalline Panels + Electric Cables, Accessories & Installation. Backed by 5-Yr Battery/Inverter & 25-Yr Panel Warranty!",
+      "customPriceNgn": 3800000,
+      "originalPriceNgn": 4250000,
+      "templateId": "crimson-flash-strike",
+      "image": "/images/projects/rooftop-panel-clamping.webp",
+      "ctaText": "Claim ₦3.8M Promo Quote",
+      "active": true
+    },
+    {
+      "id": "deal-promo-10kva-15kwh",
+      "title": "Executive Duplex Promo: 10kVA Hybrid + 15kWh Lithium + 10× 650W Solar",
+      "badge": "DUPLEX & SME PROMO",
+      "description": "10kVA Hybrid Inverter + 15kWh Lithium Battery + 10× 650W Solar Panels + Full Cables, Accessories & Installation. Runs 2× 1.5HP ACs, Pumping Machine, 2 Fridges, 2 Freezers, Microwave, 6 TVs, 10 Fans & 50 Bulbs!",
+      "customPriceNgn": 7250000,
+      "originalPriceNgn": 8100000,
+      "templateId": "phalz-cobalt-electric",
+      "image": "/images/projects/lithium-battery-array-closeup.webp",
+      "ctaText": "Claim 10kVA Promo Quote",
+      "active": true
+    }
+  ],
+  "maintenancePackages": [
+    {
+      "id": "maint-residential-annual",
+      "title": "Residential Yearly Solar & LiFePO4 Maintainers Package",
+      "badge": "YEARLY MAINTAINERS PLAN",
+      "tierLabel": "Home & Apartment Systems (1.5kVA – 10kVA)",
+      "annualPriceNgn": 180000,
+      "billingLabel": "/ year",
+      "visitsPerYear": "2 Scheduled Engineer Visits / Year + Priority Remote Support",
+      "idealFor": "Homeowners running 1.5kVA–10kVA hybrid inverters, LiFePO4 or tubular battery banks & rooftop PV arrays",
+      "features": [
+        "Bi-annual rooftop solar panel deep washing & hotspot/shading inspection",
+        "LiFePO4 BMS cell-balance health diagnostics & state-of-health (SoH) report",
+        "Inverter MPPT charge-profile calibration, firmware check & thermal fan cleaning",
+        "DC/AC breaker torque tightening, surge arrestor (SPD) & earthing continuity test",
+        "Priority WhatsApp & phone fault-response SLA all year round"
+      ],
+      "ctaText": "Get Yearly Maintenance Quote",
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "maint-duplex-sme-annual",
+      "title": "Duplex, Carport & SME Yearly Preventive O&M Package",
+      "badge": "MOST POPULAR ANNUAL CARE",
+      "tierLabel": "Executive Duplex, Carport & SME (10kVA – 20kVA)",
+      "annualPriceNgn": 320000,
+      "billingLabel": "/ year",
+      "visitsPerYear": "4 Quarterly Preventive Visits / Year + 24h Priority Dispatch",
+      "idealFor": "Large residences, clinics, pharmacies, offices & bifacial solar carport installations",
+      "features": [
+        "Quarterly PV array cleaning (4×/year) for peak Harmattan & rainy-season yield",
+        "Thermal inspection of combiner boxes, busbars, MC4 connectors & changeover",
+        "Multi-bank LiFePO4 BMS diagnostics, load-balance audit & SPD verification",
+        "Anodized roof-rail or structural steel carport bolt torque & weather-seal check",
+        "Priority 24-hour engineer callout SLA & annual system health certificate"
+      ],
+      "ctaText": "Get Yearly Maintenance Quote",
+      "popular": true,
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "maint-commercial-sla-annual",
+      "title": "Commercial & 3-Phase Industrial Annual O&M SLA Package",
+      "badge": "ENTERPRISE 3-PHASE SLA",
+      "tierLabel": "Commercial & C&I Plants (30kVA – 125kVA+)",
+      "annualPriceNgn": 750000,
+      "billingLabel": "/ year",
+      "visitsPerYear": "Quarterly Scheduled Plant O&M + Dedicated C&I SLA Desk",
+      "idealFor": "Hospitals, hotels, banks, schools, cold rooms, supermarkets & estate mini-grids",
+      "features": [
+        "Scheduled commercial PV array cleaning, string voltage curve & parallel inverter check",
+        "415V 3-phase switchgear, rotary isolator, generator-sync & auto fire-ball inspection",
+        "High-capacity LiFePO4 BESS rack telemetry audit & load-growth engineering review",
+        "Formal quarterly executive O&M compliance report & priority emergency response"
+      ],
+      "ctaText": "Request Annual SLA Quote",
+      "featured": true,
+      "active": true
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "soc-instagram",
+      "platform": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/phalzsolarenergy?hvrq=dzVwcGNhZjVwd2d0",
+      "handle": "@phalzsolarenergy",
+      "enabled": true
+    },
+    {
+      "id": "soc-facebook",
+      "platform": "Facebook",
+      "icon": "facebook",
+      "url": "https://www.facebook.com/profile.php?id=61578974281372",
+      "handle": "Phalz Solar Energy",
+      "enabled": true
+    },
+    {
+      "id": "soc-youtube",
+      "platform": "YouTube",
+      "icon": "youtube",
+      "url": "https://youtube.com/@phalzsolarenergy?si=sCU4Av5WU_vHuWet",
+      "handle": "@phalzsolarenergy",
+      "enabled": true
+    },
+    {
+      "id": "soc-tiktok",
+      "platform": "TikTok",
+      "icon": "tiktok",
+      "url": "https://www.tiktok.com/@phalz.solar.energ?_r=1&_t=ZN-9BrrF6Ffv8Q",
+      "handle": "@phalz.solar.energ",
+      "enabled": true
+    },
+    {
+      "id": "soc-whatsapp",
+      "platform": "WhatsApp Desk",
+      "icon": "whatsapp",
+      "url": "https://wa.me/2348160494886",
+      "handle": "0816 049 4886",
+      "enabled": true
+    }
+  ],
+  "supportChannels": [
+    {
+      "id": "sup-ai",
+      "title": "24/7 Instant AI Quote & FAQ Assistant",
+      "subtitle": "Calculate system cost, draft quotations & get instant technical answers",
+      "actionType": "open-chat",
+      "actionLabel": "Launch AI Assistant",
+      "badge": "INSTANT"
+    },
+    {
+      "id": "sup-whatsapp",
+      "title": "WhatsApp Engineering & Sales Desk",
+      "subtitle": "Direct chat on 0816 049 4886 for site audits, promo packages & payment receipts",
+      "actionType": "url",
+      "actionUrl": "https://wa.me/2348160494886",
+      "actionLabel": "Chat on WhatsApp (0816 049 4886)",
+      "badge": "FASTEST HUMAN"
+    },
+    {
+      "id": "sup-phone",
+      "title": "Direct Voice Hotlines",
+      "subtitle": "Call 0816 049 4886 or 0905 852 3883 (Mon–Sat 8:00 AM – 6:00 PM WAT)",
+      "actionType": "url",
+      "actionUrl": "tel:+2348160494886",
+      "actionLabel": "Call 0816 049 4886 / 0905 852 3883",
+      "badge": "VOICE DESK"
+    },
+    {
+      "id": "sup-callback",
+      "title": "Priority Engineer Callback & Support Ticket",
+      "subtitle": "Log a support ticket or maintenance request directly to our staff dashboard",
+      "actionType": "scroll-ticket",
+      "actionLabel": "Open Support Ticket",
+      "badge": "TRACKED SLA"
+    },
+    {
+      "id": "sup-email",
+      "title": "Corporate & Tender Email Desk",
+      "subtitle": "Send RFQs, C&I single-line diagrams, or institutional tenders",
+      "actionType": "url",
+      "actionUrl": "mailto:info@phalzsolarenergyltd.com",
+      "actionLabel": "Email info@phalzsolarenergyltd.com",
+      "badge": "B2B / RFQ"
+    },
+    {
+      "id": "sup-transfer",
+      "title": "Verified Bank Transfer & Billing Desk",
+      "subtitle": "View Jaiz, Zenith & Moniepoint corporate accounts & submit payment proof",
+      "actionType": "open-payment",
+      "actionLabel": "View Transfer Details",
+      "badge": "PAYMENTS"
+    }
+  ]
+}

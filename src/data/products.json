@@ -1,0 +1,185 @@
+[
+  {
+    "id": "prod-jsd-hybrid-inv",
+    "name": "jsdsolar® Pure Sine Wave MPPT Hybrid Solar Inverter",
+    "brand": "jsdsolar®",
+    "categoryId": "smart-inverters",
+    "subcategoryId": "single-phase-hybrid",
+    "badge": "IN-FIELD PROVEN",
+    "specSummary": "48V Dual-MPPT • Smart Ring LCD • Grid + Solar + Battery Priority",
+    "image": "/images/projects/jsdsolar-hybrid-install.webp",
+    "availability": "Available for EPC & Supply",
+    "priceStatus": "quote-only",
+    "highlights": [
+      "High-voltage PV MPPT solar charge controller built in",
+      "Pure sine wave output safe for inverter ACs, medical & office equipment",
+      "Configurable solar/utility/battery charging priority for Nigerian grid profiles",
+      "Illuminated status ring with real-time load, PV input & SoC telemetry"
+    ],
+    "warrantyNote": "Manufacturer warranty backed by Phalz Solar technical desk"
+  },
+  {
+    "id": "prod-jsd-lifepo4-cabinet",
+    "name": "jsdsolar® Wheeled Floor-Standing LiFePO4 Battery Cabinet",
+    "brand": "jsdsolar®",
+    "categoryId": "lifepo4-batteries",
+    "subcategoryId": "wheeled-cabinets",
+    "badge": "6,000+ CYCLES",
+    "specSummary": "LiFePO4 Chemistry • Built-in Smart BMS LCD • Heavy-Duty Casters",
+    "image": "/images/projects/lithium-battery-array-closeup.webp",
+    "availability": "Available for EPC & Supply",
+    "priceStatus": "quote-only",
+    "highlights": [
+      "Safe Lithium Iron Phosphate (LiFePO4) prismatic cells with 6,000+ cycle design life",
+      "Front-facing color LCD screen displaying cell voltage, temperature & State of Charge",
+      "Heavy-duty lockable caster wheels for clean, serviceable power-room placement",
+      "Scalable in parallel for 10kWh, 15kWh, 30kWh to 60kWh+ storage banks"
+    ],
+    "warrantyNote": "Multi-year OEM lithium warranty with local BMS diagnostic support"
+  },
+  {
+    "id": "prod-powdrive-maxwell",
+    "name": "Powdrive MAXWELL Heavy-Duty Hybrid Inverter",
+    "brand": "Powdrive MAXWELL",
+    "categoryId": "smart-inverters",
+    "subcategoryId": "three-phase-ci",
+    "badge": "C&I GRADE",
+    "specSummary": "High-Surge Hybrid • Parallel & 3-Phase Capable • Generator Sync",
+    "image": "/images/projects/commercial-power-room-engineer.webp",
+    "availability": "Available for EPC & Supply",
+    "priceStatus": "quote-only",
+    "highlights": [
+      "Engineered for demanding residential estates and commercial/industrial power rooms",
+      "Seamless diesel generator smart-port integration and high PV oversizing tolerance",
+      "Direct BMS CAN/RS485 communication with Debull, jsdsolar® & Felicity lithium banks",
+      "Robust thermal management for Nigerian ambient temperatures"
+    ],
+    "warrantyNote": "Official OEM warranty + Phalz Solar commissioning validation"
+  },
+  {
+    "id": "prod-debull-bess-tower",
+    "name": "Debull Stacked High-Capacity LiFePO4 Battery Tower",
+    "brand": "Debull Energy",
+    "categoryId": "lifepo4-batteries",
+    "subcategoryId": "stacked-towers",
+    "badge": "MODULAR BESS",
+    "specSummary": "Stackable Lithium Modules • Smart BMS • Compact Footprint",
+    "image": "/images/projects/multi-inverter-bess-plant.webp",
+    "availability": "Available for EPC & Supply",
+    "priceStatus": "quote-only",
+    "highlights": [
+      "Clean vertical modular stacking saves floor space in multi-inverter plant rooms",
+      "High continuous discharge rating suitable for heavy multi-inverter C&I loads",
+      "Integrated DC breaker & multi-protocol inverter BMS compatibility"
+    ],
+    "warrantyNote": "Verified OEM lithium warranty"
+  },
+  {
+    "id": "prod-felicity-hybrid",
+    "name": "FelicitySolar Hybrid Inverter Series (Single & Parallel)",
+    "brand": "FelicitySolar",
+    "categoryId": "smart-inverters",
+    "subcategoryId": "single-phase-hybrid",
+    "badge": "TIER-1 PARTNER",
+    "specSummary": "Pure Sine Wave • Wide PV Input Window • Proven Nigerian Serviceability",
+    "image": "/images/projects/commercial-power-room-engineer.webp",
+    "availability": "In Stock / Project Allocation",
+    "priceStatus": "quote-only",
+    "highlights": [
+      "One of Nigeria's most proven hybrid inverter platforms with local parts ecosystem",
+      "Supports parallel expansion for growing residential and commercial loads",
+      "Intelligent multi-stage charging optimized for LiFePO4 battery longevity"
+    ],
+    "warrantyNote": "Manufacturer warranty supported nationwide"
+  },
+  {
+    "id": "prod-itel-power-tank",
+    "name": "itel Energy Power Tank All-in-One ESS (IESS Series)",
+    "brand": "itel Energy",
+    "categoryId": "hybrid-solar-kits",
+    "subcategoryId": "portable-all-in-one",
+    "badge": "ALL-IN-ONE ESS",
+    "specSummary": "Integrated Inverter + LiFePO4 Battery • Sleek Plug-and-Play Enclosure",
+    "image": "/images/products/itel-power-tank-showcase.webp",
+    "availability": "In Stock at Phalz Showroom",
+    "priceStatus": "quote-only",
+    "highlights": [
+      "Combines hybrid inverter, MPPT solar charger, and LiFePO4 battery in one compact unit",
+      "Fast clean installation ideal for apartments, boutiques, pharmacies & modern offices",
+      "Backed by itel Energy's nationwide Nigerian warranty network"
+    ],
+    "warrantyNote": "Official itel Energy Nigeria warranty"
+  },
+  {
+    "id": "prod-itel-power-go",
+    "name": "itel Energy POWER GO Portable Solar Generator",
+    "brand": "itel Energy",
+    "categoryId": "hybrid-solar-kits",
+    "subcategoryId": "portable-all-in-one",
+    "badge": "PORTABLE POWER",
+    "specSummary": "Carry-Handle Lithium Station • AC/DC/USB Outputs • Solar Ready",
+    "image": "/images/team/phalz-team-itel-ess.webp",
+    "availability": "In Stock — Retail & Bulk",
+    "priceStatus": "quote-only",
+    "highlights": [
+      "Zero-fume portable power for laptops, Starlink/routers, phones, lighting & DC fans",
+      "Charges from solar panel, wall socket, or vehicle port",
+      "Perfect entry-level clean power solution or executive gift"
+    ],
+    "warrantyNote": "Official itel Energy warranty"
+  },
+  {
+    "id": "prod-bifacial-tier1-pv",
+    "name": "Tier-1 Bifacial & Monocrystalline N-Type Solar Modules (550W–650W+)",
+    "brand": "Tier-1 OEM PV",
+    "categoryId": "solar-panels-carports",
+    "subcategoryId": "bifacial-carports",
+    "badge": "BIFACIAL GAIN",
+    "specSummary": "Half-Cut Monocrystalline / Glass-Glass Bifacial • High Low-Light Yield",
+    "image": "/images/projects/bifacial-carport-underside.webp",
+    "availability": "Project & Pallet Supply",
+    "priceStatus": "quote-only",
+    "highlights": [
+      "Captures direct sunlight on top and reflected albedo light underneath on carports & light roofs",
+      "Superior performance in hazy harmattan and overcast rainy-season skies",
+      "PID-resistant cells with heavy-duty anodized aluminum frames"
+    ],
+    "warrantyNote": "Long-term linear power performance warranty"
+  },
+  {
+    "id": "prod-est-solar-fan",
+    "name": "EST Black Pearl 16\" & 18\" AC/DC Rechargeable Solar Standing Fan",
+    "brand": "EST Solar",
+    "categoryId": "infrastructure-appliances",
+    "subcategoryId": "solar-fans-appliances",
+    "badge": "IN STOCK",
+    "specSummary": "25W High-Efficiency Brushless Motor • Solar Panel Input • Remote & LED",
+    "image": "/images/products/solar-appliances-warehouse.webp",
+    "availability": "In Stock — Retail & Wholesale",
+    "priceStatus": "quote-only",
+    "highlights": [
+      "Ultra-low 25W draw keeps rooms cool all night without draining your main inverter",
+      "Dual charging: direct AC wall outlet or dedicated solar panel input",
+      "Remote control, multi-speed airflow & built-in night LED light"
+    ],
+    "warrantyNote": "Tested prior to dispatch from Phalz Solar showroom"
+  },
+  {
+    "id": "prod-aio-streetlight-borehole",
+    "name": "All-in-One Solar Street Lights, 4G Solar CCTV & Borehole VFD Kits",
+    "brand": "Phalz Infrastructure",
+    "categoryId": "infrastructure-appliances",
+    "subcategoryId": "streetlights-cctv",
+    "badge": "INFRASTRUCTURE",
+    "specSummary": "IP65/IP66 Weatherproof • Dusk-to-Dawn Radar • Submersible Pump Drives",
+    "image": "/images/projects/solar-carport-topside-array.webp",
+    "availability": "Available for Estates & Projects",
+    "priceStatus": "quote-only",
+    "highlights": [
+      "All-in-One LED solar street lights & floodlights for estates, roads & commercial yards",
+      "Solar 4G/Wi-Fi PTZ security cameras for zero-wire remote surveillance",
+      "Solar water pump inverters & submersible borehole kits sized to well depth"
+    ],
+    "warrantyNote": "Project warranty & engineering support included"
+  }
+]

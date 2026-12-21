@@ -1,0 +1,127 @@
+[
+  {
+    "id": "hybrid-solar-kits",
+    "name": "Solar Kits & Bundles",
+    "badge": "TURNKEY EPC",
+    "title": "Turnkey Residential & Commercial Hybrid Solar Bundles",
+    "summary": "Pre-engineered combinations of hybrid inverters, Grade-A LiFePO4 lithium storage, Tier-1 monocrystalline panels, surge protection, and clean trunking.",
+    "heading": "COMPLETE HYBRID SOLAR KITS SUBCATEGORIES",
+    "subcategories": [
+      {
+        "id": "home-hybrid",
+        "title": "Home & Duplex Hybrid Kits",
+        "spec": "3.5kVA – 10kVA"
+      },
+      {
+        "id": "commercial-plants",
+        "title": "Commercial & Estate Plants",
+        "spec": "15kVA – 100kVA+ 3-Phase"
+      },
+      {
+        "id": "portable-all-in-one",
+        "title": "All-in-One ESS & Portable Power",
+        "spec": "320Wh – 10kWh Plug & Play"
+      }
+    ]
+  },
+  {
+    "id": "lifepo4-batteries",
+    "name": "LiFePO4 Batteries",
+    "badge": "6,000+ CYCLES",
+    "title": "Next-Generation LiFePO4 Battery Energy Storage Banks",
+    "summary": "Floor-standing wheeled cabinets, wall-mounted modules, and high-voltage stacked lithium towers with intelligent BMS and thermal safety.",
+    "heading": "LIFEPO4 LITHIUM STORAGE (BESS) SUBCATEGORIES",
+    "subcategories": [
+      {
+        "id": "wheeled-cabinets",
+        "title": "Floor-Standing Wheeled LiFePO4",
+        "spec": "5kWh – 15kWh Modular"
+      },
+      {
+        "id": "stacked-towers",
+        "title": "High-Capacity Stacked Towers",
+        "spec": "15kWh – 60kWh+ BESS"
+      },
+      {
+        "id": "lithium-retrofits",
+        "title": "Tubular-to-Lithium Upgrades",
+        "spec": "Drop-in 24V / 48V Banks"
+      }
+    ]
+  },
+  {
+    "id": "smart-inverters",
+    "name": "Smart Inverters",
+    "badge": "PURE SINE MPPT",
+    "title": "High-Efficiency Hybrid & Three-Phase Solar Inverters",
+    "summary": "Dual-MPPT pure sine wave inverters from jsdsolar®, Powdrive MAXWELL, FelicitySolar, and itel Energy built for Nigerian grid fluctuations.",
+    "heading": "SMART HYBRID & 3-PHASE INVERTERS SUBCATEGORIES",
+    "subcategories": [
+      {
+        "id": "single-phase-hybrid",
+        "title": "Single-Phase Hybrid Inverters",
+        "spec": "3kVA – 12kVA Dual MPPT"
+      },
+      {
+        "id": "three-phase-ci",
+        "title": "Parallel & 3-Phase C&I Inverters",
+        "spec": "15kVA – 150kVA 415V"
+      },
+      {
+        "id": "protection-switchgear",
+        "title": "Combiner Boxes, SPD & Fire Safety",
+        "spec": "DC/AC Isolators & Auto Fire Balls"
+      }
+    ]
+  },
+  {
+    "id": "solar-panels-carports",
+    "name": "Panels & Carports",
+    "badge": "BIFACIAL & MONO",
+    "title": "Tier-1 Monocrystalline Arrays & Custom Solar Carports",
+    "summary": "High-wattage N-Type & Bifacial PV modules paired with precision anodized roof rails or custom-fabricated steel solar parking canopies.",
+    "heading": "TIER-1 PANELS & BIFACIAL CARPORTS SUBCATEGORIES",
+    "subcategories": [
+      {
+        "id": "bifacial-carports",
+        "title": "Bifacial Solar Carport Canopies",
+        "spec": "Custom Steel 2–20+ Car Bays"
+      },
+      {
+        "id": "rooftop-arrays",
+        "title": "Pitched & Flat Roof PV Arrays",
+        "spec": "550W – 650W+ Tier-1 Modules"
+      },
+      {
+        "id": "mounting-rails",
+        "title": "Anodized Rails & Structural BOS",
+        "spec": "Leak-Proof Roof Clamping"
+      }
+    ]
+  },
+  {
+    "id": "infrastructure-appliances",
+    "name": "Appliances & Infra",
+    "badge": "ECOSYSTEM",
+    "title": "Solar Boreholes, Street Lighting, 24/7 CCTV & DC Appliances",
+    "summary": "Extend clean energy beyond the inverter room: submersible water pumping, estate street lighting, autonomous security cameras, and rechargeable solar fans.",
+    "heading": "BOREHOLES, STREET LIGHTS, CCTV & APPLIANCES SUBCATEGORIES",
+    "subcategories": [
+      {
+        "id": "solar-fans-appliances",
+        "title": "AC/DC Solar Fans & Home Gear",
+        "spec": "16\" & 18\" Solar Rechargeable"
+      },
+      {
+        "id": "streetlights-cctv",
+        "title": "All-in-One Street Lights & 4G CCTV",
+        "spec": "Dusk-to-Dawn Perimeter Security"
+      },
+      {
+        "id": "solar-boreholes",
+        "title": "Solar Water Borehole Pumping",
+        "spec": "DC/AC Submersible Pump Drives"
+      }
+    ]
+  }
+]

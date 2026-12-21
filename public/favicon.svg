@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" fill="none">
+  <defs>
+    <linearGradient id="hexOuter" x1="20" y1="10" x2="220" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60C5FF"/>
+      <stop offset="35%" stop-color="#1D7AFC"/>
+      <stop offset="70%" stop-color="#0A3A82"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="hexInner" x1="120" y1="24" x2="120" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071B3B"/>
+      <stop offset="60%" stop-color="#041024"/>
+      <stop offset="100%" stop-color="#06214A"/>
+    </linearGradient>
+    <radialGradient id="sunCore" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#FFF3A1"/>
+      <stop offset="45%" stop-color="#FFB800"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </radialGradient>
+    <linearGradient id="boltGrad" x1="95" y1="58" x2="145" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93E2FF"/>
+      <stop offset="45%" stop-color="#1E90FF"/>
+      <stop offset="100%" stop-color="#0052CC"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="120" y1="145" x2="120" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#062A63"/>
+    </linearGradient>
+    <filter id="glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Metallic Electric-Blue Hexagon Shield -->
+  <polygon points="120,8 222,66 222,194 120,252 18,194 18,66" fill="url(#hexOuter)" stroke="#93E2FF" stroke-width="2.5"/>
+  <!-- Gold Bevel Trim -->
+  <polygon points="120,19 211,71 211,189 120,241 29,189 29,71" fill="url(#hexInner)" stroke="#F59E0B" stroke-width="2.2"/>
+
+  <!-- Radiant Solar Rays -->
+  <g stroke="#FFB800" stroke-width="3.5" stroke-linecap="round" opacity="0.92">
+    <line x1="120" y1="36" x2="120" y2="56"/>
+    <line x1="86" y1="45" x2="96" y2="63"/>
+    <line x1="154" y1="45" x2="144" y2="63"/>
+    <line x1="58" y1="68" x2="75" y2="80"/>
+    <line x1="182" y1="68" x2="165" y2="80"/>
+    <line x1="45" y1="102" x2="66" y2="106"/>
+    <line x1="195" y1="102" x2="174" y2="106"/>
+    <line x1="48" y1="134" x2="69" y2="128"/>
+    <line x1="192" y1="134" x2="171" y2="128"/>
+  </g>
+
+  <!-- Rising Golden Sun -->
+  <circle cx="120" cy="112" r="44" fill="url(#sunCore)"/>
+
+  <!-- Perspective Solar PV Array -->
+  <polygon points="72,146 168,146 200,185 120,231 40,185" fill="url(#panelGrad)" stroke="#7DD3FC" stroke-width="2"/>
+  <!-- PV Grid Lines -->
+  <g stroke="#BAE6FD" stroke-width="1.3" opacity="0.78">
+    <line x1="60" y1="160" x2="180" y2="160"/>
+    <line x1="48" y1="175" x2="192" y2="175"/>
+    <line x1="65" y1="193" x2="175" y2="193"/>
+    <line x1="92" y1="211" x2="148" y2="211"/>
+    <line x1="120" y1="146" x2="120" y2="231"/>
+    <line x1="96" y1="146" x2="72" y2="203"/>
+    <line x1="144" y1="146" x2="168" y2="203"/>
+  </g>
+
+  <!-- Electric Blue Lightning Bolt -->
+  <polygon points="146,56 94,132 123,132 101,198 156,116 126,116" fill="url(#boltGrad)" stroke="#E0F7FF" stroke-width="2.5" stroke-linejoin="round" filter="url(#glow)"/>
+</svg>

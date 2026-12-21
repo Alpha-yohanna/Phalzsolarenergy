@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-NG">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101f33" />
+    <!-- Raise ?v= whenever the icon changes, so browsers drop their saved copy. -->
+    <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <title>Phalz Solar Energy Ltd</title>
+    <script>
+      // Logo intro: home page only, once per session, never with reduced motion. "#intro" replays it.
+      try {
+        if (location.pathname === '/' && !matchMedia('(prefers-reduced-motion: reduce)').matches && (location.hash === '#intro' || (!location.hash && !sessionStorage.getItem('phalz_intro_seen')))) {
+          document.documentElement.classList.add('show-intro')
+          sessionStorage.setItem('phalz_intro_seen', '1')
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

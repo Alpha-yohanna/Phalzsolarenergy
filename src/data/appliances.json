@@ -1,0 +1,145 @@
+[
+  {
+    "id": "led_bulb",
+    "name": "LED Lighting Point / Security Bulb",
+    "note": "Zero motor surge • Mostly evening load (Surge: 1×)",
+    "surge": 1,
+    "duty": 1,
+    "night": 0.85,
+    "qty": 8,
+    "watts": 12,
+    "hours": 8
+  },
+  {
+    "id": "solar_dc_fan",
+    "name": "Energy-Saving / Brushless AC-DC Standing Fan",
+    "note": "Ultra-low brushless draw (Surge: 1.2×)",
+    "surge": 1.2,
+    "duty": 1,
+    "night": 0.65,
+    "qty": 2,
+    "watts": 28,
+    "hours": 10
+  },
+  {
+    "id": "ceiling_fan",
+    "name": "Standard AC Ceiling / Standing Fan",
+    "note": "1.5× inductive motor start (Surge: 1.5×)",
+    "surge": 1.5,
+    "duty": 1,
+    "night": 0.6,
+    "qty": 0,
+    "watts": 65,
+    "hours": 8
+  },
+  {
+    "id": "smart_tv",
+    "name": "Smart LED TV (43\"–65\") + Decoder + Soundbar",
+    "note": "Pure sine wave electronic load (Surge: 1.1×)",
+    "surge": 1.1,
+    "duty": 1,
+    "night": 0.7,
+    "qty": 1,
+    "watts": 130,
+    "hours": 6
+  },
+  {
+    "id": "laptop_workstation",
+    "name": "Laptop / Desktop Monitor Workstation",
+    "note": "Primarily daytime solar load (Surge: 1.1×)",
+    "surge": 1.1,
+    "duty": 0.9,
+    "night": 0.3,
+    "qty": 0,
+    "watts": 75,
+    "hours": 8
+  },
+  {
+    "id": "starlink_router",
+    "name": "Starlink Dish + Wi-Fi Router + CCTV NVR",
+    "note": "24/7 uninterrupted critical load (Surge: 1.15×)",
+    "surge": 1.15,
+    "duty": 0.85,
+    "night": 0.5,
+    "qty": 0,
+    "watts": 75,
+    "hours": 24
+  },
+  {
+    "id": "fridge_inverter",
+    "name": "Home Refrigerator / Dispenser (Compressor)",
+    "note": "2.8× compressor surge • 65% thermostat duty cycle (Surge: 2.8×)",
+    "surge": 2.8,
+    "duty": 0.65,
+    "night": 0.45,
+    "qty": 1,
+    "watts": 160,
+    "hours": 16
+  },
+  {
+    "id": "deep_freezer",
+    "name": "Chest Deep Freezer (200L–400L)",
+    "note": "3.2× compressor start • Best chilled peak daytime (Surge: 3.2×)",
+    "surge": 3.2,
+    "duty": 0.65,
+    "night": 0.4,
+    "qty": 0,
+    "watts": 220,
+    "hours": 14
+  },
+  {
+    "id": "inverter_ac_1hp",
+    "name": "1.0 HP Inverter Split Air Conditioner",
+    "note": "Soft-start VFD compressor (75% modulated duty) (Surge: 1.5×)",
+    "surge": 1.5,
+    "duty": 0.75,
+    "night": 0.55,
+    "qty": 0,
+    "watts": 780,
+    "hours": 6
+  },
+  {
+    "id": "inverter_ac_1_5hp",
+    "name": "1.5 HP Inverter Split Air Conditioner",
+    "note": "High load — requires 48V LiFePO4 storage (Surge: 1.6×)",
+    "surge": 1.6,
+    "duty": 0.75,
+    "night": 0.5,
+    "qty": 0,
+    "watts": 1120,
+    "hours": 6
+  },
+  {
+    "id": "microwave_kettle",
+    "name": "Microwave / Blender / Short Kitchen Appliance",
+    "note": "Short daytime burst load (Surge: 1.3×)",
+    "surge": 1.3,
+    "duty": 1,
+    "night": 0.25,
+    "qty": 0,
+    "watts": 1200,
+    "hours": 0.5
+  },
+  {
+    "id": "borehole_pump",
+    "name": "1.0–1.5 HP Submersible Water Borehole Pump",
+    "note": "3.6× heavy motor inrush — run strictly in daytime sun (Surge: 3.6×)",
+    "surge": 3.6,
+    "duty": 1,
+    "night": 0.5,
+    "qty": 0,
+    "watts": 1100,
+    "hours": 1
+  },
+  {
+    "id": "office_printer_pos",
+    "name": "Office Printer / POS / Medical Diagnostic Unit",
+    "note": "Commercial daytime equipment (Surge: 2×)",
+    "surge": 2,
+    "duty": 0.6,
+    "night": 0.15,
+    "qty": 0,
+    "watts": 180,
+    "hours": 6
+  }
+]
