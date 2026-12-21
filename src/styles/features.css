@@ -338,10 +338,20 @@ button.text-link:hover { text-decoration: underline; text-underline-offset: 4px;
 .modal-head h2 { font-size: 1.5rem; }
 .modal-close { flex: none; width: 2.75rem; height: 2.75rem; margin: -0.375rem -0.625rem 0 0; padding: 0; border: 0; background: none; font-size: 1.75rem; line-height: 1; cursor: pointer; }
 .modal .small-print { margin-top: 1rem; }
-.pay-banner { margin-bottom: 1rem; padding: 0.875rem 1.125rem; background: var(--tint); border-left: 3px solid var(--gold); }
-.bank-list li { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem 1.5rem; flex-wrap: wrap; padding-block: 1rem; border-top: 1px solid var(--line); }
-.bank-list li > div > * { display: block; }
-.bank-list .account-number { font: 600 1.5rem/1.35 var(--display); font-variant-numeric: tabular-nums; }
+.pay-banner { margin-bottom: 1.25rem; padding: 0.875rem 1.125rem; background: var(--navy-900); color: var(--on-dark-soft); border-left: 4px solid var(--gold); border-radius: var(--radius); overflow-wrap: anywhere; }
+.pay-banner strong { color: #fff; }
+.pay-banner .pay-amount { font: 600 1.625rem/1.35 var(--display); color: var(--gold); }
+.pay-intro { margin-bottom: 0.875rem; color: var(--ink-soft); }
+.bank-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.875rem; }
+.bank-list li { display: flex; flex-direction: column; padding: 1rem; border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 0.5rem; background: var(--tint); }
+.bank-list h3 { font-size: 1rem; color: var(--blue); }
+.bank-list .account-number { margin-block: 0.25rem 0.375rem; font: 700 1.5rem/1.35 var(--display); font-variant-numeric: tabular-nums; letter-spacing: 0.02em; user-select: all; }
+.account-name { margin-bottom: 0.875rem; font-size: 0.875rem; line-height: 1.45; color: var(--ink-soft); }
+.account-name strong { display: block; color: var(--ink); }
+.bank-list .button { margin-top: auto; padding-inline: 0.5rem; font-size: 0.875rem; }
+.bank-list .button-outline:not(:hover) { background: #fff; }
+.copy-failed { margin-top: 0.5rem; font-size: 0.875rem; color: var(--danger); }
+@media (max-width: 859px) { .bank-list { grid-template-columns: 1fr; gap: 0.75rem; } .bank-list li { padding: 0.75rem 1rem; } .account-name { margin-bottom: 0.625rem; } }
 .proof-form { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .proof-form > :is(h3, .field-grid) { margin-bottom: 1.25rem; }
 .proof-form .form-status { margin-top: 1rem; }

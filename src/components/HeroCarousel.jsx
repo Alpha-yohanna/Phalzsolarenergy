@@ -5,7 +5,8 @@ import { Photo } from './ui.jsx'
 const stepMs = 2000 // one photo every two seconds; the second half of each step is the slide itself
 
 // Photos beside "Bank transfer pay". The set is laid out twice and the track moves right by exactly
-// one set, so the last frame matches the first and the loop has no visible seam.
+// one set, so the last frame matches the first and the loop has no visible seam. On phones each
+// slide is one whole photo; the blurred backdrop (phones and tablets only) fills the frame around landscape photos.
 export default function HeroCarousel({ photos }) {
   const { mediaSlots } = useSite()
   const frame = useRef(null)
@@ -28,9 +29,12 @@ export default function HeroCarousel({ photos }) {
   }, [count])
 
   if (count === 0) return null
-  const set = (copy) => shown.map(({ slot, name, label, caption, alt }) => (
+  const set = (copy) => shown.map(({ slot, name, label, caption, alt }, index) => (
     <figure key={copy + slot} aria-hidden={copy === 'repeat' || undefined}>
-      <Photo name={name} slot={slot} alt={copy === 'repeat' ? '' : alt} eager className="hero-photo" />
+      <div className="hero-frame">
+        <Photo name={name} slot={slot} alt="" eager priority={false} className="hero-backdrop" />
+        <Photo name={name} slot={slot} alt={copy === 'repeat' ? '' : alt} eager priority={copy === 'main' && index === 0} className="hero-photo" />
+      </div>
       <figcaption><strong>{label}</strong>{mediaSlots[slot]?.caption || caption}</figcaption>
     </figure>
   ))

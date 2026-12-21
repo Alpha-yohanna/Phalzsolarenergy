@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { naira, whatsappNumber } from '../lib/format.js'
 import { quotationDocument, quotationText } from '../lib/quotation.js'
-import { useSite } from '../lib/useSite.js'
+import { useOverlays, useSite } from '../lib/useSite.js'
 import Modal from './Modal.jsx'
 import { Button } from './ui.jsx'
 
@@ -47,7 +47,8 @@ export function QuoteTable({ quote }) {
 }
 
 export default function QuoteModal() {
-  const { quote, closeQuote, openPayment, banks, company, whatsapp } = useSite()
+  const { quote } = useOverlays()
+  const { closeQuote, openPayment, banks, company, whatsapp } = useSite()
   if (!quote) return null
   const html = () => quotationDocument(quote, banks, company)
   const download = () => {

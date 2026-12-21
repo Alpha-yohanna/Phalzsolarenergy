@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { naira, postJson } from '../lib/format.js'
-import { useSite } from '../lib/useSite.js'
+import { useOverlays, useSite } from '../lib/useSite.js'
 import Icon from './Icon.jsx'
 import { Button } from './ui.jsx'
 
@@ -13,7 +13,8 @@ const topics = [
 ]
 
 export default function ChatAssistant() {
-  const { chatOpen, setChatOpen, openQuote, whatsapp } = useSite()
+  const { chatOpen } = useOverlays()
+  const { setChatOpen, openQuote, whatsapp } = useSite()
   const [messages, setMessages] = useState([])
   const [draft, setDraft] = useState('')
   const [busy, setBusy] = useState(false)

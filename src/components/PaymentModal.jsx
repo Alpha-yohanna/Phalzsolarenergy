@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { naira, postJson } from '../lib/format.js'
-import { useSite } from '../lib/useSite.js'
+import { useOverlays, useSite } from '../lib/useSite.js'
 import Modal from './Modal.jsx'
 import { Button } from './ui.jsx'
 
@@ -12,11 +12,10 @@ function PaymentPanel({ payment, onClose }) {
   const receipt = whatsapp(`Hello Phalz Solar Accounts Desk, I have completed a bank transfer${amountNgn ? ` of ${naira(amountNgn)} for ${quoteRef || title}` : ''}. Here is my payment confirmation:`)
 
   const copy = async (number) => {
-    try {
-      await navigator.clipboard.writeText(number)
-      setCopied(number)
-      setTimeout(() => setCopied(null), 1800)
-    } catch { setCopied(null) }
+    let ok = true
+    try { await navigator.clipboard.writeText(number) } catch { ok = false }
+    setCopied({ number, ok })
+    if (ok) setTimeout(() => setCopied((current) => (current?.number === number ? null : current)), 2500)
   }
   const submit = async (event) => {
     event.preventDefault()
@@ -33,20 +32,31 @@ function PaymentPanel({ payment, onClose }) {
   }
 
   return (
-    <Modal title="Pay by bank transfer" onClose={onClose}>
-      {amountNgn > 0 && <p className="pay-banner">Paying for <strong>{title}</strong><br />Amount: <strong>{naira(amountNgn)}</strong></p>}
-      {banks.length === 0 && <p>Please contact our <a className="underlined" href={whatsapp('Hello Phalz Solar, please confirm your corporate transfer details.')} target="_blank" rel="noopener noreferrer">WhatsApp Engineering Desk</a> to confirm active corporate transfer details.</p>}
-      {banks.length > 0 && (
-        <ul className="bank-list">
-          {banks.map(({ id, bankName, accountName, accountNumber, accountType }) => (
-            <li key={id}>
-              <div><strong>{bankName}</strong><span className="account-number">{accountNumber}</span><span>{accountName}. {accountType}</span></div>
-              <Button variant="outline" onClick={() => copy(accountNumber)} aria-label={`Copy ${bankName} account number`}>{copied === accountNumber ? 'Copied' : 'Copy number'}</Button>
-            </li>
-          ))}
-        </ul>
+    <Modal title="Pay by bank transfer" onClose={onClose} wide>
+      {amountNgn > 0 && (
+        <div className="pay-banner">
+          <p>Paying for <strong>{title}</strong></p>
+          <p className="pay-amount">{naira(amountNgn)}</p>
+          {quoteRef && <p>Reference: <strong>{quoteRef}</strong></p>}
+        </div>
       )}
-      {banks[0]?.instructions && <p className="small-print">{banks[0].instructions}</p>}
+      <p className="pay-intro">Transfer to any one of these company accounts.</p>
+      <ul className="bank-list">
+        {banks.map(({ id, bankName, accountName, accountNumber, accountType }) => {
+          const result = copied?.number === accountNumber ? copied : null
+          return (
+            <li key={id}>
+              <h3>{bankName}</h3>
+              <p className="account-number">{accountNumber}</p>
+              <p className="account-name"><strong>{accountName}</strong>{accountType}</p>
+              <Button variant={result?.ok ? 'primary' : 'outline'} icon={result?.ok ? 'check' : 'copy'} onClick={() => copy(accountNumber)} aria-label={`Copy ${bankName} account number`}>{result?.ok ? 'Copied' : 'Copy account number'}</Button>
+              {result && !result.ok && <p className="copy-failed">Press and hold the number above to copy it.</p>}
+            </li>
+          )
+        })}
+      </ul>
+      <p className="visually-hidden" role="status">{copied?.ok && `Account number ${copied.number} copied`}</p>
+      <p className="small-print">{banks[0].instructions}</p>
       <form className="proof-form" onSubmit={submit}>
         <h3>Already transferred? Notify our team</h3>
         <div className="field-grid">
@@ -69,6 +79,7 @@ function PaymentPanel({ payment, onClose }) {
 }
 
 export default function PaymentModal() {
-  const { payment, closePayment } = useSite()
+  const { payment } = useOverlays()
+  const { closePayment } = useSite()
   return payment && <PaymentPanel payment={payment} onClose={closePayment} />
 }

@@ -19,7 +19,7 @@ export function TextLink({ href, children }) {
 }
 
 // `slot` names a photo that staff can replace or hide from the admin dashboard.
-export function Photo({ name, alt, slot, position, ratio, eager = false, className = '' }) {
+export function Photo({ name, alt, slot, position, ratio, eager = false, priority = eager, className = '' }) {
   const setting = useSite().mediaSlots[slot]
   if (setting?.hidden) return null
   const replaced = setting?.imageUrl && setting.imageUrl !== setting.defaultUrl
@@ -29,7 +29,7 @@ export function Photo({ name, alt, slot, position, ratio, eager = false, classNa
       <img
         src={replaced ? setting.imageUrl : fallback} alt={alt} width="555" height="741"
         style={{ objectPosition: replaced ? undefined : position ?? photoFocus(fallback) }}
-        loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : undefined} decoding="async"
+        loading={eager ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} decoding="async"
         onError={({ currentTarget }) => { if (!currentTarget.src.endsWith(fallback)) currentTarget.src = fallback }}
       />
     </div>

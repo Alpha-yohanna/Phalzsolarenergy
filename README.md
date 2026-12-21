@@ -18,20 +18,20 @@ Prices, promo deals, maintenance plans, bank accounts, support channels, staff-m
 
 | Path | Used for |
 | --- | --- |
-| `GET /api/public-state` | Company details, deals, maintenance plans, bank accounts, prices, photos |
+| `GET /api/public-state` | Company details, deals, maintenance plans, prices, photos |
 | `POST /api/quote-calculate` | System sizing and itemised quotation |
 | `POST /api/chat` | AI assistant |
 | `POST /api/lead` | Contact and support form |
 | `POST /api/support-ticket` | Payment alerts, generated quotations, chat escalations |
 | `POST /api/newsletter` | Newsletter sign-up |
 
-**When deploying, `/api/*` (and any folder staff-uploaded photos are served from) must keep reaching that backend.** If the backend is unreachable, pages still show the details in `src/data/snapshot.json`. Quotations and forms show an error with a WhatsApp alternative. Bank accounts are never stored in the code.
+**When deploying, `/api/*` (and any folder staff-uploaded photos are served from) must keep reaching that backend.** If the backend is unreachable, pages still show the details in `src/data/snapshot.json`. Quotations and forms show an error with a WhatsApp alternative. Bank accounts are in `src/data/banks.js`; dashboard changes to them do not reach this site.
 
 `npm run dev` and `npm run preview` forward `/api` to the live site (see `vite.config.js`), so **a form submitted locally reaches the real staff dashboard.**
 
 ## Deploy
 
-Upload `dist/` to a static host that serves `/about` from `about.html` and unknown paths from `404.html`, with `/api/*` routed as above.
+Upload `dist/` to a static host that serves `/about` from `about.html` and unknown paths from `404.html`, with `/api/*` routed as above. `vercel.json` does this on Vercel.
 
 ## Where things are
 

@@ -1,20 +1,22 @@
-import { StrictMode } from 'react'
+import { StrictMode, startTransition } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import './styles/base.css'
 import './styles/components.css'
 import './styles/pages.css'
 import './styles/features.css'
 import App from './App.jsx'
-import { matchRoute } from './routes.js'
+import { loadPage, matchRoute } from './routes.js'
 
 const root = document.getElementById('root')
-const route = matchRoute(window.location.pathname)
-const app = <StrictMode><App route={route} /></StrictMode>
 
 // Production pages are prerendered (see scripts/prerender.mjs); the dev server starts empty.
-if (root.firstElementChild) {
-  hydrateRoot(root, app)
-} else {
-  document.title = route.title
-  createRoot(root).render(app)
-}
+loadPage(matchRoute(window.location.pathname)).then((route) => {
+  const app = <StrictMode><App route={route} /></StrictMode>
+  if (root.firstElementChild) {
+    // As a transition, React works in short slices, so taps and scrolling are never held up.
+    startTransition(() => { hydrateRoot(root, app) })
+  } else {
+    document.title = route.title
+    createRoot(root).render(app)
+  }
+})

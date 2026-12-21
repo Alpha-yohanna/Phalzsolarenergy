@@ -1,10 +1,10 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { startTransition, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { banks } from '../data/banks.js'
 import snapshot from '../data/snapshot.json'
 import { naira, postJson } from '../lib/format.js'
-import { SiteContext } from '../lib/useSite.js'
+import { OverlayContext, SiteContext } from '../lib/useSite.js'
 
-// Bank accounts are deliberately not in the snapshot: they are only ever shown live from the backend.
-const initial = { ...snapshot, bankAccounts: [], publicPricing: null, mediaSlots: {} }
+const initial = { ...snapshot, publicPricing: null, mediaSlots: {} }
 const active = (list) => (list ?? []).filter((item) => item.active !== false)
 
 export default function SiteProvider({ children }) {
@@ -17,7 +17,7 @@ export default function SiteProvider({ children }) {
   useEffect(() => {
     fetch('/api/public-state')
       .then((response) => (response.ok ? response.json() : null))
-      .then((state) => { if (state?.ok) setLive({ ...initial, ...state }) })
+      .then((state) => { if (state?.ok) startTransition(() => setLive({ ...initial, ...state })) })
       .catch(() => {}) // The built-in snapshot stays on screen.
   }, [])
 
@@ -39,20 +39,21 @@ export default function SiteProvider({ children }) {
       company,
       deals: active(live.deals),
       maintenance: active(live.maintenancePackages),
-      banks: active(live.bankAccounts),
+      banks,
       socials: live.socialLinks.filter((item) => item.enabled !== false && item.url),
       supportChannels: live.supportChannels,
       pricing: live.publicPricing,
       mediaSlots: live.mediaSlots ?? {},
       whatsapp: (message) => `https://wa.me/${number}${message ? `?text=${encodeURIComponent(message)}` : ''}`,
       logQuote,
-      quote, payment, chatOpen, setChatOpen,
+      setChatOpen,
       openQuote: (item) => { logQuote(item); setQuote(item) },
       closeQuote: () => setQuote(null),
       openPayment: (details = {}) => { setQuote(null); setPayment(details) },
       closePayment: () => setPayment(null),
     }
-  }, [live, quote, payment, chatOpen, logQuote])
+  }, [live, logQuote])
+  const overlays = useMemo(() => ({ quote, payment, chatOpen }), [quote, payment, chatOpen])
 
-  return <SiteContext value={value}>{children}</SiteContext>
+  return <SiteContext value={value}><OverlayContext value={overlays}>{children}</OverlayContext></SiteContext>
 }

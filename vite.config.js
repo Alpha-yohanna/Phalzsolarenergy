@@ -12,6 +12,13 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  build: {
+    manifest: true, // read, then removed, by scripts/prerender.mjs
+    rolldownOptions: {
+      // React changes far less often than the site, so returning visitors keep it cached.
+      output: { codeSplitting: { groups: [{ name: 'react', test: /node_modules[\\/](react|react-dom|scheduler)[\\/]/ }] } },
+    },
+  },
   server: { proxy },
   preview: { proxy },
 })
