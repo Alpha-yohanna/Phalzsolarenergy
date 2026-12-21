@@ -23,9 +23,9 @@ export function quotationText(quote, banks, forCustomer) {
 }
 
 const styles = `*{box-sizing:border-box}body{font:14px/1.5 "Segoe UI",Arial,sans-serif;margin:0;padding:28px;color:#101c2c;background:#f5f7fa}.sheet{max-width:840px;margin:0 auto;background:#fff;padding:34px}
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;background:#101f33;color:#fff;padding:22px 26px;border-bottom:4px solid #e5a323}.top,th{print-color-adjust:exact;-webkit-print-color-adjust:exact}.top h1{margin:2px 0 4px;font-size:21px}.top p{margin:0;font-size:12px;color:#cbd5e1}.top .gold{color:#f0b843}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;background:#101f33;color:#fff;padding:22px 26px;border-bottom:4px solid #e0b655}.top,th{print-color-adjust:exact;-webkit-print-color-adjust:exact}.top h1{margin:2px 0 4px;font-size:21px}.top p{margin:0;font-size:12px;color:#cbd5e1}.top .gold{color:#e0b655}
 .meta{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0;padding:14px 18px;background:#f5f7fa}table{width:100%;border-collapse:collapse;margin:16px 0}th{background:#101f33;color:#fff;padding:10px;text-align:left}td{padding:10px;border-bottom:1px solid #dbe2ea;vertical-align:top}small{color:#475569}.c{text-align:center}.r{text-align:right;white-space:nowrap}
-.total{margin:14px 0 24px;text-align:right}.total strong{display:block;font-size:26px}h2{font-size:15px}.bank{margin-bottom:10px;padding-left:12px;border-left:4px solid #e5a323}.bar{max-width:840px;margin:0 auto 14px;text-align:right}button{padding:10px 18px;border:0;border-radius:4px;background:#173f68;color:#fff;font-weight:600;cursor:pointer}
+.total{margin:14px 0 24px;text-align:right}.total strong{display:block;font-size:26px}h2{font-size:15px}.bank{margin-bottom:10px;padding-left:12px;border-left:4px solid #e0b655}.bar{max-width:840px;margin:0 auto 14px;text-align:right}button{padding:10px 18px;border:0;border-radius:4px;background:#173f68;color:#fff;font-weight:600;cursor:pointer}
 @media(max-width:600px){body{padding:0}.sheet{padding:16px}.meta{grid-template-columns:1fr}td,th{padding:8px 5px}}@media print{body{background:#fff;padding:0}.sheet{padding:0}.bar{display:none}}`
 
 export function quotationDocument(quote, banks, company) {

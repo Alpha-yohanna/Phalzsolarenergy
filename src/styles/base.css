@@ -8,8 +8,9 @@
   --navy-800: #1a3049;
   --blue: #173f68;
   --blue-dark: #0f2f50;
-  --gold: #e5a323;
-  --gold-light: #f0b843;
+  --gold: #e0b655;
+  --gold-light: #ebca7c; /* hover on gold buttons */
+  --gold-dark: #7a5a12; /* small gold text on white */
   --canvas: #ffffff;
   --tint: #f5f7fa;
   --ink: #101c2c;
@@ -43,7 +44,7 @@ img, svg { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button, input, select, textarea { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
-:is(.utility-bar, .hero, .section-dark, .cta-band, .site-footer) :focus-visible { outline-color: var(--gold-light); }
+:is(.utility-bar, .hero, .section-dark, .cta-band, .site-footer) :focus-visible { outline-color: var(--gold); }
 
 h1, h2, h3 { font-family: var(--display); font-weight: 600; text-wrap: balance; }
 h1 { font-size: clamp(2.125rem, 4vw, 3.25rem); line-height: 1.14; letter-spacing: -0.025em; }

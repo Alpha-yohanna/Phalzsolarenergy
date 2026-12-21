@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import departments from '../data/departments.json'
-import { navigation } from '../data/site.js'
+import { navigation, site } from '../data/site.js'
 import { useSite } from '../lib/useSite.js'
 import Icon from './Icon.jsx'
 import Logo from './Logo.jsx'
@@ -69,7 +69,10 @@ export default function Header({ path }) {
       </div>
       <header className={`site-header ${open ? 'is-open' : ''}`}>
         <div className="container header-inner">
-          <Logo />
+          <div className="header-brand">
+            <Logo />
+            <p className="rc-badge"><abbr title="Company registration number">RC:</abbr> {site.headerRc}</p>
+          </div>
           <div className="header-actions">
             <button ref={searchRef} type="button" className="icon-button" aria-expanded={search} aria-controls="site-search" onClick={() => { setSearch(!search); setOpen(false) }}>
               <span className="visually-hidden">Search products</span><Icon name="search" size={22} />

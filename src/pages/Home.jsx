@@ -1,5 +1,7 @@
 import Catalog from '../components/Catalog.jsx'
 import FaqList from '../components/FaqList.jsx'
+import HeroCarousel from '../components/HeroCarousel.jsx'
+import Icon from '../components/Icon.jsx'
 import Intro from '../components/Intro.jsx'
 import { Deals, FeaturedPackages, MaintenancePlans, WarrantyStrip } from '../components/Offers.jsx'
 import ServiceExplorer from '../components/ServiceExplorer.jsx'
@@ -13,16 +15,11 @@ const facts = [['6,000+', 'Cycle Grade-A LiFePO4'], ['1–3 Phase', '230V Home t
 const [leadProject, ...otherProjects] = projects
 const solution = (project) => project.sections[1].text
 
-function HeroPhoto({ slot, name, label, caption, alt }) {
-  const setting = useSite().mediaSlots[slot]
-  if (setting?.hidden) return null
-  return (
-    <figure>
-      <Photo name={name} slot={slot} alt={alt} eager className="hero-photo" />
-      <figcaption><strong>{label}</strong>{setting?.caption || caption}</figcaption>
-    </figure>
-  )
-}
+const heroPhotos = [
+  { slot: 'hero-main', name: 'residential-hybrid-install', label: 'Verified install', caption: 'Executive Hybrid Inverter & LiFePO4 Storage', alt: 'Phalz Solar engineer beside an installed jsdsolar hybrid inverter and wheeled LiFePO4 battery bank' },
+  { slot: 'hero-top-right', name: 'multi-inverter-plant', label: 'C&I BESS plant', caption: '4× Hybrid Inverters + Auto Fire Safety', alt: 'Multi-inverter commercial solar plant room with Debull and jsdsolar lithium banks' },
+  { slot: 'hero-bottom-right', name: 'solar-carport-array', label: 'Architectural solar', caption: 'Custom Bifacial Solar Carport Canopy', alt: 'Custom steel solar carport canopy installed by Phalz Solar' },
+]
 
 export default function Home() {
   const { openPayment } = useSite()
@@ -33,17 +30,13 @@ export default function Home() {
         <div className="hero-copy">
           <h1>Powering Homes, Industry &amp; Limitless Ambition.</h1>
           <p className="lead">From silent 24/7 residential hybrid systems and custom <strong>bifacial solar carports</strong> to heavy-duty <strong>415V multi-inverter LiFePO4 battery plants</strong>, solar boreholes, street lighting, and portable ESS—Phalz Solar Energy Limited engineers clean power built to outlast the grid.</p>
-          <div className="button-row">
-            <Button href="/estimator">Instant load &amp; cost quotation</Button>
-            <Button href="/categories" variant="outline-light">Explore categories &amp; hardware</Button>
+          <div className="hero-actions">
+            <Button href="/estimator" icon="calculator"><span>Instant Load &amp; Cost Quotation</span><Icon name="arrow" size={20} /></Button>
+            <Button href="/categories" variant="outline-light" icon="grid"><span>Explore Categories &amp; Hardware</span><Icon name="arrow" size={20} /></Button>
+            <Button variant="navy" icon="bank" aria-haspopup="dialog" onClick={() => openPayment()}><span>Bank Transfer Pay</span><Icon name="arrow" size={20} /></Button>
           </div>
-          <button type="button" className="text-link hero-pay" onClick={() => openPayment()}>Bank transfer pay</button>
         </div>
-        <div className="hero-photos">
-          <HeroPhoto slot="hero-main" name="residential-hybrid-install" label="Verified install" caption="Executive Hybrid Inverter & LiFePO4 Storage" alt="Phalz Solar engineer beside an installed jsdsolar hybrid inverter and wheeled LiFePO4 battery bank" />
-          <HeroPhoto slot="hero-top-right" name="multi-inverter-plant" label="C&I BESS plant" caption="4× Hybrid Inverters + Auto Fire Safety" alt="Multi-inverter commercial solar plant room with Debull and jsdsolar lithium banks" />
-          <HeroPhoto slot="hero-bottom-right" name="solar-carport-array" label="Architectural solar" caption="Custom Bifacial Solar Carport Canopy" alt="Custom steel solar carport canopy installed by Phalz Solar" />
-        </div>
+        <HeroCarousel photos={heroPhotos} />
       </section>
       <div className="facts"><div className="container"><dl className="warranty-strip">{facts.map(([value, label]) => <div key={value}><dt>{label}</dt><dd>{value}</dd></div>)}</dl></div></div>
 

@@ -3,11 +3,24 @@
 .hero-copy { align-self: center; padding-block: clamp(3rem, 6vw, 5.5rem); padding-inline: max(var(--gutter), calc((100vw - 80rem) / 2 + var(--gutter))) clamp(2rem, 4.5vw, 4.5rem); }
 .hero-copy .lead { margin-block: 1.375rem 2.25rem; max-width: 52ch; color: var(--on-dark-soft); }
 .hero-copy .lead strong { font-weight: 600; color: #fff; }
-.hero-pay { margin-top: 0.875rem; }
-.hero .hero-pay { color: var(--on-dark); font-size: 0.9375rem; }
-.hero-photos { display: grid; grid-template-columns: 1.2fr 1fr; grid-template-rows: 1fr 1fr; gap: 3px; min-height: min(41rem, calc(100vh - 7.5rem)); }
-.hero-photos figure { position: relative; min-height: 0; }
-.hero-photos figure:first-child { grid-row: 1 / span 2; }
+.hero-actions { display: grid; grid-auto-rows: 1fr; gap: 0.875rem; max-width: 27rem; }
+.hero-actions .button { justify-content: flex-start; gap: 0.875rem; width: 100%; min-height: 3.5rem; padding: 0.75rem 1.25rem; border-radius: 0.5rem; font-size: 1rem; text-align: left; transition: background-color 0.25s, border-color 0.25s, box-shadow 0.25s, translate 0.25s; }
+.hero-actions .button span { flex: 1; }
+.hero-actions .icon { flex: none; }
+.hero-actions .icon:last-child { transition: translate 0.25s; }
+.hero-actions .button:not(.button-primary) .icon { color: var(--gold); }
+.hero-actions .button-primary { color: var(--navy-900); }
+.hero-actions .button-outline-light:hover { background: rgb(245 247 250 / 0.08); border-color: var(--on-dark); color: #fff; }
+.button-navy { background: var(--blue-dark); border-color: rgb(224 182 85 / 0.45); color: #fff; }
+.button-navy:hover { background: var(--blue); border-color: var(--gold); }
+.hero-actions .button:hover { translate: 0 -2px; box-shadow: 0 0.5rem 1.25rem rgb(0 0 0 / 0.28); }
+.hero-actions .button:hover .icon:last-child { translate: 4px 0; }
+.hero-actions .button:active { translate: 0; box-shadow: none; }
+.hero-photos { container-type: inline-size; position: relative; overflow: hidden; min-height: min(41rem, calc(100vh - 7.5rem)); }
+/* Two copies of the photo set, resting on the second; HeroCarousel.jsx moves the track. */
+.hero-track { --slide: 54.5cqw; position: absolute; inset: 0 auto 0 0; display: flex; transform: translateX(-50%); will-change: transform; }
+.hero-track.is-single { --slide: 100cqw; transform: none; }
+.hero-photos figure { position: relative; flex: none; width: var(--slide); border-right: 3px solid var(--navy-900); }
 .hero-photos .photo { position: absolute; inset: 0; border-radius: 0; }
 .hero-photos figcaption { position: absolute; inset: auto auto 0 0; max-width: 88%; margin: 0; padding: 0.625rem 1rem; background: var(--navy-900); font-size: 0.875rem; line-height: 1.45; color: var(--on-dark-soft); }
 .hero-photos figcaption strong { display: block; font-weight: 600; color: #fff; }
@@ -18,6 +31,9 @@
   .hero-copy { padding-inline: var(--gutter); padding-block: 3rem 2.75rem; }
   .hero-photos { min-height: 0; height: min(36rem, 125vw); }
 }
+@media (max-width: 767px) { .hero-actions { max-width: none; } }
+@media (max-width: 399px) { .hero-actions .button { gap: 0.625rem; padding-inline: 1rem; font-size: 0.9375rem; } }
+@media (max-width: 599px) { .hero-track:not(.is-single) { --slide: 72cqw; } }
 @media (max-width: 479px) { .hero-photos figcaption { max-width: 100%; padding: 0.5rem 0.75rem; font-size: 0.8125rem; } }
 
 /* Shared two-column layouts */
@@ -52,7 +68,7 @@
 .package-table tbody th { font: 600 1.25rem/1.35 var(--display); white-space: nowrap; }
 .package-table td span { display: block; }
 .package-table .amount { font: 600 1.25rem/1.35 var(--display); color: var(--blue); }
-.package-table .amount span { font: 600 0.875rem/1.5 var(--body); color: #92500a; }
+.package-table .amount span { font: 600 0.875rem/1.5 var(--body); color: var(--gold-dark); }
 .small-print { margin-top: 1.75rem; max-width: 75ch; font-size: 0.9375rem; color: var(--ink-soft); }
 @media (max-width: 1023px) {
   .package-table, .package-table tbody { display: block; }

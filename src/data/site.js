@@ -5,6 +5,7 @@ export const site = {
   shortName: 'Phalz Solar Energy Ltd',
   url: 'https://phalzsolarenergyltd.com',
   rc: '9840139',
+  headerRc: '9848139', // shown beside the header logo; differs from `rc`, confirm which is correct
   description: 'Phalz Solar Energy Limited (RC: 9840139) designs, supplies, installs, and maintains residential hybrid systems, 3-phase commercial & industrial solar plants, LiFePO4 battery energy storage banks, bifacial solar carports, solar boreholes, street lighting, and smart solar appliances across Nigeria.',
 }
 
